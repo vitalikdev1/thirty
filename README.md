@@ -1,6 +1,13 @@
 ![Thirty CRM — ВК, MAX, Telegram и WhatsApp в одной CRM](thirty/assets/cover.svg)
 
 <p align="center">
+  <a href="https://github.com/vitalikdev1/thirty/"><img alt="Звёзды" src="https://img.shields.io/github/stars/vitalikdev1/thirty?style=flat-square&amp;labelColor=103A32&amp;color=BFEA77&amp;logo=github"></a>
+  <a href="https://github.com/vitalikdev1/thirty/forks"><img alt="Форки" src="https://img.shields.io/github/forks/vitalikdev1/thirty?style=flat-square&amp;labelColor=103A32&amp;color=BFEA77"></a>
+  <a href="https://github.com/vitalikdev1/thirty/pulls"><img alt="Открытые запросы на слияние" src="https://img.shields.io/github/issues-pr/vitalikdev1/thirty?style=flat-square&amp;labelColor=103A32&amp;color=BFEA77"></a>
+  <a href="https://github.com/vitalikdev1/thirty/commits/main/"><img alt="Последний коммит" src="https://img.shields.io/github/last-commit/vitalikdev1/thirty?style=flat-square&amp;labelColor=103A32&amp;color=BFEA77"></a>
+</p>
+
+<p align="center">
   <a href="thirty/README.md#запуск-и-переход-с-версии-с-ключом"><strong>Установка</strong></a> &nbsp; · &nbsp;
   <a href="thirty/README.md#каналы">Подключение каналов</a> &nbsp; · &nbsp;
   <a href="thirty/inbox/.env.example">Настройки</a> &nbsp; · &nbsp;
@@ -56,7 +63,7 @@ cp .env.example .env
 node --env-file=.env server.mjs
 ```
 
-**4. Добавьте виджет.** Направьте запросы с `/thirty/` на локальный порт `8787`, настройте iFrame на дашборде и зарегистрируйте вебхук мессенджера.
+**4. Добавьте виджет.** Настройте прокси так, чтобы он убирал префикс `/thirty/` и передавал запросы на порт `8787`. На дашборде добавьте iFrame с адресом `https://crm.example.com/thirty/`, заменив домен на свой. Зарегистрируйте вебхук мессенджера.
 
 **[Открыть руководство с примером конфигурации Caddy и проверкой подключения →](thirty/README.md)**
 
@@ -90,4 +97,4 @@ node --test thirty/inbox/inbox.test.mjs
 
 Thirty основан на [Twenty CRM](https://github.com/twentyhq/twenty). Спасибо команде и участникам проекта за открытую кодовую базу.
 
-[Лицензии](LICENSE) · [Сообщить об ошибке](https://github.com/vitalikdev1/thirty/issues) · [Проверки Thirty](.github/workflows/thirty.yml)
+[Лицензии](LICENSE) · [История изменений](https://github.com/vitalikdev1/thirty/commits/main/) · [Проверки Thirty](https://github.com/vitalikdev1/thirty/actions/workflows/thirty.yml)
