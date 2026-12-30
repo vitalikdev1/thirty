@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Переписка · Thirty</title>
+  <link rel="stylesheet" href="/style.css" />
+  <form id="login">
+    <h2>Сообщения клиентов</h2>
+    <input
+      type="password"
+      placeholder="Ключ оператора"
+      aria-label="Ключ оператора"
+      required
+    />
+    <button>Войти</button>
+  </form>
+  <main hidden>
+    <aside>
+      <header>Диалоги <button id="exit">Выйти</button></header>
+      <nav></nav>
+    </aside>
+    <section>
+      <header id="title">Выберите диалог</header>
+      <article></article>
+      <form id="reply" hidden>
+        <textarea
+          maxlength="4000"
+          required
+          placeholder="Ваш ответ"
+          aria-label="Ваш ответ"
+        ></textarea>
+        <button>Отправить</button>
+      </form>
+    </section>
+  </main>
+  <footer role="status"></footer>
+  <script type="module" src="/app.js"></script>
+</html>
