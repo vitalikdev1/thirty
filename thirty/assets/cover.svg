@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
+  <title id="title">Thirty CRM</title>
+  <desc id="description">Четыре мессенджера в одной CRM. Пример переписки с клиентом в MAX.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#447269"/>
+    </pattern>
+    <linearGradient id="forest" x2="1" y2=".3">
+      <stop stop-color="#092520"/>
+      <stop offset="1" stop-color="#16463d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="26" fill="url(#forest)"/>
+  <path fill="url(#grid)" d="M624 0h550q26 0 26 26v348q0 26-26 26H624z"/>
+  <g fill="none" stroke="#499784" stroke-width="1.5" opacity=".65">
+    <circle cx="936" cy="200" r="183"/>
+    <circle cx="936" cy="200" r="216"/>
+    <circle cx="936" cy="200" r="249"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path fill="#d5ff78" d="M60 63q0-13 13-13h52q13 0 13 13v36q0 13-13 13H92l-22 16v-16q-10-2-10-13z"/>
+    <path fill="none" stroke="#092520" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M76 67h17L82 80h4a8 8 0 1 1-9 12M105 76a9 9 0 0 1 18 0v11a9 9 0 0 1-18 0z"/>
+    <text x="54" y="228" font-size="108" font-weight="700" letter-spacing="-5" fill="#f3fff8">Thirty<tspan dx="26" fill="#d5ff78">CRM</tspan></text>
+    <text x="60" y="288" font-size="32" fill="#f3fff8">Четыре мессенджера в одной CRM</text>
+    <text x="61" y="348" font-size="21" fill="#a5d6c6">ВК   /   MAX   /   Telegram   /   WhatsApp</text>
+    <g transform="translate(685 85)">
+      <path fill="#f1faf6" d="M0 22Q0 0 22 0H330Q352 0 352 22V90Q352 112 330 112H32L0 132Z"/>
+      <circle cx="39" cy="35" r="16" fill="#2352cc"/>
+      <text x="39" y="41" text-anchor="middle" fill="white" font-size="18" font-weight="700">А</text>
+      <text x="66" y="42" font-size="21" font-weight="700" fill="#123d34">Анна · MAX</text>
+      <text x="24" y="84" font-size="25" fill="#092520">Пришлёте смету?</text>
+    </g>
+    <g transform="translate(812 218)">
+      <path fill="#d5ff78" d="M0 22Q0 0 22 0H302Q324 0 324 22V137L292 116H22Q0 116 0 94Z"/>
+      <text x="23" y="42" font-size="25" fill="#092520">Да, вот расчёт</text>
+      <rect x="22" y="59" width="190" height="39" rx="10" fill="#b9e762"/>
+      <path d="M39 69h11l6 6v14H39zM50 69v7h6" stroke="#173c32" fill="none" stroke-width="2" stroke-linejoin="round"/>
+      <text x="68" y="86" font-size="20" font-weight="700" fill="#173c32">Смета.pdf</text>
+    </g>
+  </g>
+</svg>

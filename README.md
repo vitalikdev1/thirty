@@ -1,186 +1,89 @@
+![Thirty CRM — ВК, MAX, Telegram и WhatsApp в одной CRM](thirty/assets/cover.svg)
+
+<p align="center">
+  <a href="thirty/README.md#запуск-и-переход-с-версии-с-ключом"><strong>Установка</strong></a> &nbsp; · &nbsp;
+  <a href="thirty/README.md#каналы">Подключение каналов</a> &nbsp; · &nbsp;
+  <a href="thirty/inbox/.env.example">Настройки</a> &nbsp; · &nbsp;
+  <a href="thirty/README.md#обновление-twenty">Обновление</a>
+</p>
+
 # Thirty CRM
 
-Форк [Twenty](https://github.com/twentyhq/twenty) с единым окном переписки для ВК, MAX, Telegram и WhatsApp Business. Переписка открывается на дашборде с текущей сессией Twenty. Привяжите диалог к карточке клиента и отправляйте текст, фотографии и PDF прямо из CRM.
+**Thirty** — форк [Twenty](https://github.com/twentyhq/twenty) для команд, которые общаются с клиентами в мессенджерах. Менеджер открывает дашборд «Сообщения», видит входящие из четырёх каналов и отвечает из CRM. Клиент получает ответ там, где начал разговор.
 
-**[Установка, подключение каналов и обновление форка](thirty/README.md)** · [Настройки сервиса](thirty/inbox/.env.example)
+## От первого сообщения до ответа
 
-Модуль запускается отдельно и требует настройки вебхуков. Ниже сохранена документация проекта Twenty.
+1. **Анна пишет в MAX.** В списке диалогов появляется её сообщение с просьбой прислать смету. Рядом с именем виден канал, в заголовке чата — ID собеседника.
+2. **Менеджер находит Анну в CRM.** Поиск по имени или фамилии позволяет открыть карточку, проверить данные и привязать диалог. Если Анна позже напишет в Telegram, второй чат можно связать с той же карточкой.
+3. **Менеджер отправляет PDF.** Смета уходит Анне в MAX. В переписке остаются файл и текст ответа. Карточку клиента можно снова открыть по имени в заголовке чата.
+
+## Подключить мессенджер
+
+Можно начать с одного канала. Для каждого подключения нужна учётная запись соответствующей платформы и публичный HTTPS-адрес для входящих событий.
+
+| Канал | Что подключить | Инструкция |
+| :--- | :--- | :--- |
+| **ВКонтакте** | Сообщения сообщества | [Настроить Callback API →](thirty/README.md#вконтакте) |
+| **MAX** | Чат-бот организации | [Подписаться на события →](thirty/README.md#max) |
+| **Telegram** | Бот, созданный через BotFather | [Установить вебхук →](thirty/README.md#telegram) |
+| **WhatsApp** | Номер WhatsApp Business | [Подключить Cloud API →](thirty/README.md#whatsapp-business) |
+
+**Форматы.** Личные сообщения, JPEG, PNG и PDF до 5 МБ. За один раз можно отправить один файл с подписью до 1024 символов. Групповые чаты, голосовые сообщения, видео и импорт старой переписки пока не поддерживаются.
+
+## Запустить на своём сервере
+
+Для работы нужны развёрнутая CRM из этого форка, Node.js 24 LTS и HTTPS. Сервис переписки запускается отдельно. Виджет открывается по пути `/thirty/` на домене CRM и использует текущую сессию Twenty.
+
+**1. Подготовьте настройки** из корня репозитория.
+
+```sh
+cd thirty/inbox
+cp .env.example .env
+```
+
+**2. Заполните `.env`.** Укажите домен CRM в `CRM_ORIGIN`, идентификатор рабочего пространства в `WORKSPACE_ID` и секреты выбранного канала.
+
+> [!IMPORTANT]
+> Перед подключением клиентов задайте `OPERATOR_IDS`. Если оставить список пустым, непривязанные диалоги увидят все участники активного рабочего пространства. Для связанных диалогов сервис дополнительно проверяет доступ к карточке клиента.
+
+**3. Запустите сервис** из каталога `thirty/inbox`.
+
+```sh
+node --env-file=.env server.mjs
+```
+
+**4. Добавьте виджет.** Направьте запросы с `/thirty/` на локальный порт `8787`, настройте iFrame на дашборде и зарегистрируйте вебхук мессенджера.
+
+**[Открыть руководство с примером конфигурации Caddy и проверкой подключения →](thirty/README.md)**
+
+## Устройство форка
+
+| Компонент | Назначение |
+| :--- | :--- |
+| [Виджет](thirty/inbox/app.js) | Список диалогов, поиск клиентов, вложения и ответы |
+| [Интеграция с Twenty](thirty/inbox/crm.mjs) | Проверка сессии, рабочего пространства и доступа к записям Person |
+| [Каналы](thirty/inbox/channels.mjs) и [файлы](thirty/inbox/media.mjs) | Приём событий и обмен сообщениями через API мессенджеров |
+| [Сервис переписки](thirty/inbox/server.mjs) | HTTP API и база SQLite с сообщениями, привязками и файлами |
+| [Обновление форка](thirty/update.mjs) | Слияние релизов Twenty с сохранением README, каталога `thirty/` и проверок форка |
+
+История хранится отдельно от карточки клиента. Входящие файлы сохраняются локально при первом скачивании. Включите базу SQLite в резервное копирование вместе с данными CRM.
+
+<details>
+<summary><strong>Как проверить изменения перед обновлением</strong></summary>
+
+Из корня репозитория выполните команды для проверки интерфейсного скрипта и HTTP-сценариев с имитацией API провайдеров.
+
+```sh
+node --check thirty/inbox/app.js
+node --test thirty/inbox/inbox.test.mjs
+```
+
+Обновляйте Twenty в отдельной ветке по [инструкции для форка](thirty/README.md#обновление-twenty). На тестовой копии проверьте вход, доступ к карточкам и обмен файлами. Защита файлов действует при использовании скрипта обновления.
+
+</details>
 
 ---
 
-<p align="center">
-  <a href="https://www.twenty.com">
-    <img src="./packages/twenty-website/public/images/core/logo.svg" width="100px" alt="Twenty logo" />
-  </a>
-</p>
+Thirty основан на [Twenty CRM](https://github.com/twentyhq/twenty). Спасибо команде и участникам проекта за открытую кодовую базу.
 
-<h2 align="center">The #1 Open-Source CRM</h2>
-
-<p align="center"><a href="https://twenty.com"><img src="./packages/twenty-website/public/images/readme/globe-icon.svg" width="12" height="12"/> Website</a> · <a href="https://docs.twenty.com"><img src="./packages/twenty-website/public/images/readme/book-icon.svg" width="12" height="12"/> Documentation</a> · <a href="https://github.com/orgs/twentyhq/projects/1"><img src="./packages/twenty-website/public/images/readme/map-icon.svg" width="12" height="12"/> Roadmap </a> · <a href="https://discord.gg/cx5n4Jzs57"><img src="./packages/twenty-website/public/images/readme/discord-icon.svg" width="12" height="12"/> Discord</a> · <a href="https://www.figma.com/file/xt8O9mFeLl46C5InWwoMrN/Twenty"><img src="./packages/twenty-website/public/images/readme/figma-icon.webp"  width="12" height="12"/>  Figma</a></p>
-
-<p align="center">
-  <a href="https://www.twenty.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/github-cover-dark.webp" />
-      <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/github-cover-light.webp" />
-      <img src="./packages/twenty-website/public/images/readme/github-cover-light.webp" alt="Twenty banner" />
-    </picture>
-  </a>
-</p>
-
-<br />
-
-# Why Twenty
-
-Twenty gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves. Twenty is the CRM you build, ship, and version like the rest of your stack.
-
-<a href="https://twenty.com/resources/why-twenty"><img src="./packages/twenty-website/public/images/readme/star-icon.svg" width="14" height="14"/> Learn more about why we built Twenty</a>
-
-<br />
-
-# Installation
-
-### <img src="./packages/twenty-website/public/images/readme/globe-icon.svg" width="14" height="14"/> Cloud
-
-The fastest way to get started. Sign up at [twenty.com](https://twenty.com) and spin up a workspace in under a minute, with no infrastructure to manage and always up to date.
-
-### <img src="./packages/twenty-website/public/images/readme/book-icon.svg" width="14" height="14"/> Build an app
-
-Scaffold a new app with the Twenty CLI:
-
-```bash
-npm install -g twenty
-twenty app init my-app
-cd my-app
-yarn install
-```
-
-Define objects, fields, and views as code:
-
-```ts
-import { defineObject, FieldType } from 'twenty-sdk/define';
-
-export default defineObject({
-  nameSingular: 'deal',
-  namePlural: 'deals',
-  labelSingular: 'Deal',
-  labelPlural: 'Deals',
-  fields: [
-    { name: 'name', label: 'Name', type: FieldType.TEXT },
-    { name: 'amount', label: 'Amount', type: FieldType.CURRENCY },
-    { name: 'closeDate', label: 'Close Date', type: FieldType.DATE_TIME },
-  ],
-});
-```
-
-Then ship it to your workspace:
-
-```bash
-twenty auth login --url https://your-workspace.twenty.com
-twenty app publish --private
-```
-
-See the [app development guide](https://docs.twenty.com/developers/extend/apps/getting-started) for objects, views, agents, and logic functions.
-
-Building with a coding agent? Install the official [Twenty app skills](./packages/twenty-agent-skills), which work in Claude Code, Codex, Cursor, Pi, and any other harness supported by the `skills` CLI:
-
-```bash
-npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list
-```
-
-[`SKILLS.md`](./SKILLS.md) explains the other skill families in this repository and who they are for.
-
-### <img src="./packages/twenty-website/public/images/readme/rocket-icon.svg" width="14" height="14"/> Self-hosting
-
-Run Twenty on your own infrastructure with [Docker Compose](https://docs.twenty.com/developers/self-host/capabilities/docker-compose), or contribute locally via the [local setup guide](https://docs.twenty.com/developers/contribute/capabilities/local-setup).
-
-<br />
-<br />
-
-# Everything you need
-
-Twenty gives you the building blocks of a modern CRM (objects, views, workflows, and agents) and lets you extend them as code. Here's a tour of what's in the box.
-
-Want to go deeper? Read the <a href="https://docs.twenty.com/user-guide/introduction"><img src="./packages/twenty-website/public/images/readme/planner-icon.svg" width="14" height="14"/> User Guide</a> for product walkthroughs, or the <a href="https://docs.twenty.com"><img src="./packages/twenty-website/public/images/readme/book-icon.svg" width="14" height="14"/> Documentation</a> for developer reference.
-
-<table align="center">
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-build-apps-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-build-apps-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-build-apps-light.webp" alt="Create your apps" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/developers/extend/apps/getting-started"><img src="./packages/twenty-website/public/images/readme/code-icon.svg" width="16" height="16"/> Learn more about apps in doc</a></p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-version-control-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-version-control-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-version-control-light.webp" alt="Stay on top with version control" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/developers/extend/apps/publishing"><img src="./packages/twenty-website/public/images/readme/monitor-icon.svg" width="16" height="16"/> Learn more about version control in doc</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-all-tools-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-all-tools-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-all-tools-light.webp" alt="All the tools you need to build anything" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/developers/extend/apps/building"><img src="./packages/twenty-website/public/images/readme/rocket-icon.svg" width="16" height="16"/> Learn more about primitives in doc</a></p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-tools-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-tools-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-tools-light.webp" alt="Customize your layouts" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/user-guide/layout/overview"><img src="./packages/twenty-website/public/images/readme/planner-icon.svg" width="16" height="16"/> Learn more about layouts in doc</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-ai-agents-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-ai-agents-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-ai-agents-light.webp" alt="AI agents and chats" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/user-guide/ai/overview"><img src="./packages/twenty-website/public/images/readme/message-icon.svg" width="16" height="16"/> Learn more about AI in doc</a></p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./packages/twenty-website/public/images/readme/v2-crm-tools-dark.webp" />
-        <source media="(prefers-color-scheme: light)" srcset="./packages/twenty-website/public/images/readme/v2-crm-tools-light.webp" />
-        <img src="./packages/twenty-website/public/images/readme/v2-crm-tools-light.webp" alt="Plus all the tools of a good CRM" />
-      </picture>
-      <p align="center"><a href="https://docs.twenty.com/user-guide/introduction"><img src="./packages/twenty-website/public/images/readme/star-icon.svg" width="16" height="16"/> Learn more about CRM features in doc</a></p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-# Stack
-
-- <a href="https://www.typescriptlang.org/"><img src="./packages/twenty-website/public/images/readme/stack-typescript.svg" width="14" height="14"/> TypeScript</a>
-- <a href="https://nx.dev/"><img src="./packages/twenty-website/public/images/readme/stack-nx.svg" width="14" height="14"/> Nx</a>
-- <a href="https://nestjs.com/"><img src="./packages/twenty-website/public/images/readme/stack-nestjs.svg" width="14" height="14"/> NestJS</a>, with <a href="https://bullmq.io/">BullMQ</a>, <a href="https://www.postgresql.org/"><img src="./packages/twenty-website/public/images/readme/stack-postgresql.svg" width="14" height="14"/> PostgreSQL</a>, <a href="https://redis.io/"><img src="./packages/twenty-website/public/images/readme/stack-redis.svg" width="14" height="14"/> Redis</a>
-- <a href="https://reactjs.org/"><img src="./packages/twenty-website/public/images/readme/stack-react.svg" width="14" height="14"/> React</a>, with <a href="https://jotai.org/">Jotai</a>, <a href="https://linaria.dev/">Linaria</a> and <a href="https://lingui.dev/">Lingui</a>
-
-# Thanks
-
-<p align="center">
-  <a href="https://greptile.com"><img src="./packages/twenty-website/public/images/readme/greptile.webp" height="28" alt="Greptile" /></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://sentry.io/"><img src="./packages/twenty-website/public/images/readme/sentry.webp" height="28" alt="Sentry" /></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://crowdin.com/"><img src="./packages/twenty-website/public/images/readme/crowdin.webp" height="28" alt="Crowdin" /></a>
-</p>
-
-Thanks to these amazing services that we use and recommend for code review (Greptile), catching bugs (Sentry) and translating (Crowdin).
-
-# Join the Community
-
-<p><a href="https://github.com/twentyhq/twenty"><img src="./packages/twenty-website/public/images/readme/star-icon.svg" width="12" height="12"/> Star the repo</a> · <a href="https://discord.gg/cx5n4Jzs57"><img src="./packages/twenty-website/public/images/readme/discord-icon.svg" width="12" height="12"/> Discord</a> · <a href="https://github.com/twentyhq/twenty/discussions"><img src="./packages/twenty-website/public/images/readme/message-icon.svg" width="12" height="12"/> Feature requests</a> · <a href="https://github.com/orgs/twentyhq/projects/1/views/35"><img src="./packages/twenty-website/public/images/readme/rocket-icon.svg" width="12" height="12"/> Releases</a> · <a href="https://twitter.com/twentycrm"><img src="./packages/twenty-website/public/images/readme/x-icon.svg" width="12" height="12"/> X</a> · <a href="https://www.linkedin.com/company/twenty/"><img src="./packages/twenty-website/public/images/readme/linkedin-icon.svg" width="12" height="12"/> LinkedIn</a> · <a href="https://twenty.crowdin.com/twenty"><img src="./packages/twenty-website/public/images/readme/language-icon.svg" width="12" height="12"/> Crowdin</a> · <a href="https://github.com/twentyhq/twenty/contribute"><img src="./packages/twenty-website/public/images/readme/code-icon.svg" width="12" height="12"/> Contribute</a></p>
+[Лицензии](LICENSE) · [Сообщить об ошибке](https://github.com/vitalikdev1/thirty/issues) · [Проверки Thirty](.github/workflows/thirty.yml)
