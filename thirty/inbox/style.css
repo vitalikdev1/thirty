@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font: 14px/1.5 system-ui;
+  color: #24292f;
+  background: white;
+}
+[hidden] {
+  display: none !important;
+}
+#contact {
+  padding: 8px 12px;
+  max-height: 34%;
+  overflow: auto;
+}
+#search,
+#reply,
+#results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#search input {
+  flex: 1;
+}
+#card {
+  margin-right: 12px;
+}
+#file {
+  max-width: 180px;
+}
+#results button,
+#unlink,
+article button {
+  background: #eef1f6;
+  color: #184596;
+  margin-top: 4px;
+}
+article button {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+#results a {
+  margin-left: 6px;
+}
+main {
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  height: calc(100dvh - 34px);
+}
+aside,
+section {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+aside {
+  border-right: 1px solid #ddd;
+}
+header,
+#reply {
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+header {
+  min-height: 60px;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+}
+nav,
+article {
+  overflow: auto;
+  flex: 1;
+  padding: 8px;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  border-radius: 7px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  min-width: 0;
+}
+textarea {
+  flex: 1;
+  resize: vertical;
+}
+button {
+  cursor: pointer;
+  background: #245cd1;
+  color: white;
+  border: none;
+}
+button:disabled {
+  opacity: 0.5;
+}
+nav button {
+  background: white;
+  color: inherit;
+  text-align: left;
+}
+nav button,
+small {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+small {
+  color: #616d80;
+}
+nav button:hover {
+  background: #f6f7fa;
+}
+nav button.active,
+p.sent {
+  background: #e5efff;
+}
+p {
+  width: fit-content;
+  max-width: 85%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #f1f3f5;
+}
+.sent {
+  margin-left: auto;
+}
+footer {
+  color: #a83122;
+  padding-inline: 12px;
+}
+@media (max-width: 540px) {
+  header,
+  #reply {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

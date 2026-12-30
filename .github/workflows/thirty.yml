@@ -1,0 +1,23 @@
+name: Thirty
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: grep -F 'thirty/README.md' README.md
+      - run: grep -q 'WidgetType.IFRAME' packages/twenty-front/src/modules/side-panel/pages/page-layout/components/SidePanelPageLayoutDashboardWidgetTypeSelect.tsx
+      - run: grep -F 'allow-downloads' packages/twenty-front/src/modules/page-layout/widgets/iframe/components/IframeWidget.tsx
+      - run: grep -F 'x-twenty-session-cookie' packages/twenty-shared/src/constants/SessionCookieOptInHeaderName.ts
+      - run: grep -F '__Host-twenty-session' packages/twenty-server/src/engine/core-modules/user-session/constants/user-session-secure-cookie-name.constant.ts
+      - run: node --check thirty/inbox/app.js
+      - run: node --test thirty/inbox/inbox.test.mjs

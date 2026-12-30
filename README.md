@@ -1,3 +1,13 @@
+# Thirty CRM
+
+Форк [Twenty](https://github.com/twentyhq/twenty) с единым окном переписки для ВК, MAX, Telegram и WhatsApp Business. Переписка открывается на дашборде с текущей сессией Twenty. Привяжите диалог к карточке клиента и отправляйте текст, фотографии и PDF прямо из CRM.
+
+**[Установка, подключение каналов и обновление форка](thirty/README.md)** · [Настройки сервиса](thirty/inbox/.env.example)
+
+Модуль запускается отдельно и требует настройки вебхуков. Ниже сохранена документация проекта Twenty.
+
+---
+
 <p align="center">
   <a href="https://www.twenty.com">
     <img src="./packages/twenty-website/public/images/core/logo.svg" width="100px" alt="Twenty logo" />

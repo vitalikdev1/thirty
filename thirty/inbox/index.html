@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Переписка · Thirty</title>
+  <link rel="stylesheet" href="./style.css" />
+
+  <main hidden>
+    <aside>
+      <header>Диалоги</header>
+      <nav></nav>
+    </aside>
+    <section>
+      <header id="title">Выберите диалог</header>
+      <div id="contact" hidden>
+        <a id="card" target="_blank" rel="noopener" hidden></a>
+        <button id="unlink" hidden>Отвязать</button>
+        <form id="search">
+          <input
+            maxlength="100"
+            required
+            placeholder="Имя или фамилия"
+            aria-label="Поиск клиента"
+          /><button>Найти клиента</button>
+        </form>
+        <div id="results"></div>
+      </div>
+      <article></article>
+      <form id="reply" hidden>
+        <input
+          type="file"
+          id="file"
+          aria-label="Вложение до 5 МБ"
+          accept="image/jpeg,image/png,application/pdf"
+        /><textarea
+          maxlength="4000"
+          placeholder="Ваш ответ"
+          aria-label="Ваш ответ"
+        ></textarea>
+        <button>Отправить</button>
+      </form>
+    </section>
+  </main>
+  <footer role="status"></footer>
+  <script type="module" src="./app.js"></script>
+</html>

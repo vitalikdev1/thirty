@@ -153,7 +153,9 @@ export const IframeWidget = ({ widget }: IframeWidgetProps) => {
         onLoad={handleIframeLoad}
         onError={handleIframeError}
         sandbox={doNotTranslate(
-          'allow-scripts allow-forms allow-popups allow-same-origin',
+          safeUrl === window.location.origin + '/thirty/'
+            ? 'allow-scripts allow-forms allow-popups allow-same-origin allow-downloads'
+            : 'allow-scripts allow-forms allow-popups allow-same-origin',
         )}
         allow="encrypted-media"
         allowFullScreen
