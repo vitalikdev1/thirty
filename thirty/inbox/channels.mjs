@@ -1,3 +1,4 @@
+import { attachments, upload } from './media.mjs';
 import { createHmac, randomInt, timingSafeEqual } from 'node:crypto';
 
 export function matches(value, secret) {
@@ -10,14 +11,23 @@ export function matches(value, secret) {
 export function receive(channel, headers, raw, settings) {
   const event = JSON.parse(raw);
   const messages = [];
-  function add(peer, id, name, text) {
-    if (!peer || !id || typeof text !== 'string' || !text.trim()) return;
+  function add(peer, id, name, text, message) {
+    const files = attachments(channel, message);
+    text ??= '';
+    if (
+      !peer ||
+      !id ||
+      typeof text !== 'string' ||
+      (!text.trim() && !files.length)
+    )
+      return;
     messages.push([
       channel,
       String(peer),
       String(id),
       name || String(peer),
       text,
+      files,
     ]);
   }
 
@@ -37,7 +47,8 @@ export function receive(channel, headers, raw, settings) {
           message.chat.id,
           message.message_id,
           message.chat.first_name,
-          message.text,
+          message.text ?? message.caption,
+          message,
         );
       break;
     }
@@ -58,6 +69,7 @@ export function receive(channel, headers, raw, settings) {
           message.body?.mid,
           message.sender?.name,
           message.body?.text,
+          message,
         );
       break;
     }
@@ -84,6 +96,7 @@ export function receive(channel, headers, raw, settings) {
           message.conversation_message_id || message.id,
           null,
           message.text,
+          message,
         );
       break;
     }
@@ -111,7 +124,10 @@ export function receive(channel, headers, raw, settings) {
               message.from,
               message.id,
               contact?.profile?.name,
-              message.text?.body,
+              message.text?.body ??
+                message.image?.caption ??
+                message.document?.caption,
+              message,
             );
           }
         }
@@ -124,7 +140,7 @@ export function receive(channel, headers, raw, settings) {
   return { messages, response: 'ok' };
 }
 
-export async function send({ channel, peer }, text, settings, request) {
+export async function send({ channel, peer }, text, settings, request, file) {
   let url, body, authorization;
   switch (channel) {
     case 'telegram':
@@ -173,15 +189,34 @@ export async function send({ channel, peer }, text, settings, request) {
     default:
       return false;
   }
+  if (file) {
+    const media = await upload(channel, peer, file, settings, request);
+    if (channel === 'telegram') {
+      url = url.replace(
+        '/sendMessage',
+        media.has('photo') ? '/sendPhoto' : '/sendDocument',
+      );
+      body = media;
+      if (text) body.set('caption', text);
+    }
+    if (channel === 'max') body = { ...(text && { text }), attachments: media };
+    if (channel === 'vk') body.set('attachment', media);
+    if (channel === 'whatsapp') {
+      if (text) media[media.type].caption = text;
+      body = { messaging_product: 'whatsapp', to: peer, ...media };
+    }
+  }
+  const multipart = body instanceof FormData;
   const response = await request(url, {
     method: 'POST',
     redirect: 'error',
     signal: AbortSignal.timeout(12000),
     headers: {
       ...(authorization && { Authorization: authorization }),
-      ...(channel !== 'vk' && { 'Content-Type': 'application/json' }),
+      ...(!multipart &&
+        channel !== 'vk' && { 'Content-Type': 'application/json' }),
     },
-    body: channel === 'vk' ? body : JSON.stringify(body),
+    body: multipart || channel === 'vk' ? body : JSON.stringify(body),
   });
   if (!response.ok) return false;
   const result = await response.json();
