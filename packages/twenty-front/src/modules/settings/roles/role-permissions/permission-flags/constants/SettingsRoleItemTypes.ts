@@ -6,9 +6,11 @@ import { ItemPermissionFlag } from 'twenty-shared/constants';
 import {
   type IconComponent,
   IconBrandTypescript,
+  IconLayoutDashboard,
   IconLego,
   IconSettingsAutomation,
   IconTable,
+  IconWebhook,
 } from 'twenty-ui/icon';
 
 export type SettingsRoleItemTypeAction = {
@@ -115,6 +117,29 @@ export const SETTINGS_ROLE_ITEM_TYPES: SettingsRoleItemType[] = [
     ],
   },
   {
+    key: 'webhook',
+    label: msg`Webhooks`,
+    Icon: IconWebhook,
+    actions: [
+      {
+        itemPermissionFlag: ItemPermissionFlag.WEBHOOK_READ,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.read,
+      },
+      {
+        itemPermissionFlag: ItemPermissionFlag.WEBHOOK_UPDATE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.update,
+      },
+      {
+        itemPermissionFlag: ItemPermissionFlag.WEBHOOK_CREATE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.create,
+      },
+      {
+        itemPermissionFlag: ItemPermissionFlag.WEBHOOK_DELETE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.delete,
+      },
+    ],
+  },
+  {
     key: 'view',
     label: msg`Views`,
     Icon: IconTable,
@@ -129,6 +154,25 @@ export const SETTINGS_ROLE_ITEM_TYPES: SettingsRoleItemType[] = [
       },
       {
         itemPermissionFlag: ItemPermissionFlag.VIEW_DELETE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.delete,
+      },
+    ],
+  },
+  {
+    key: 'page',
+    label: msg`Dashboards and pages`,
+    Icon: IconLayoutDashboard,
+    actions: [
+      {
+        itemPermissionFlag: ItemPermissionFlag.PAGE_UPDATE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.update,
+      },
+      {
+        itemPermissionFlag: ItemPermissionFlag.PAGE_CREATE,
+        ...SETTINGS_ROLE_ITEM_ACTIONS.create,
+      },
+      {
+        itemPermissionFlag: ItemPermissionFlag.PAGE_DELETE,
         ...SETTINGS_ROLE_ITEM_ACTIONS.delete,
       },
     ],

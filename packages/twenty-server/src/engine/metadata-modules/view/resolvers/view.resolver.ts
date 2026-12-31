@@ -1,3 +1,4 @@
+import { PageLayoutAccessService } from 'src/engine/metadata-modules/page-layout-access/services/page-layout-access.service';
 import { UseFilters, UseGuards, UsePipes } from '@nestjs/common';
 import {
   Args,
@@ -40,6 +41,7 @@ import { ViewSortDTO } from 'src/engine/metadata-modules/view-sort/dtos/view-sor
 import { CreateViewInput } from 'src/engine/metadata-modules/view/dtos/inputs/create-view.input';
 import { UpdateViewInput } from 'src/engine/metadata-modules/view/dtos/inputs/update-view.input';
 import { UpsertViewWidgetInput } from 'src/engine/metadata-modules/view/dtos/inputs/upsert-view-widget.input';
+import { ViewCallerPermissionsDTO } from 'src/engine/metadata-modules/view/dtos/view-caller-permissions.dto';
 import { ViewDTO } from 'src/engine/metadata-modules/view/dtos/view.dto';
 import { IS_CUSTOM_DEPRECATION_REASON } from 'src/engine/metadata-modules/utils/constants/is-custom-deprecation-reason.constant';
 import { type ViewEntity } from 'src/engine/metadata-modules/view/entities/view.entity';
@@ -59,6 +61,7 @@ import { NoPermissionGuard } from 'src/engine/guards/no-permission.guard';
 @UseFilters(ViewGraphqlApiExceptionFilter, AuthGraphqlApiExceptionFilter)
 export class ViewResolver {
   constructor(
+    private readonly pageLayoutAccessService: PageLayoutAccessService,
     private readonly viewService: ViewService,
     private readonly viewWidgetUpsertService: ViewWidgetUpsertService,
     private readonly applicationTranslationCatalogService: ApplicationTranslationCatalogService,
@@ -102,6 +105,19 @@ export class ViewResolver {
     @AuthWorkspace() workspace: WorkspaceEntity,
   ): boolean {
     return view.applicationId === workspace.workspaceCustomApplicationId;
+  }
+
+  @ResolveField(() => ViewCallerPermissionsDTO)
+  @UseGuards(NoPermissionGuard)
+  async callerPermissions(
+    @Parent() view: ViewDTO,
+    @Context() context: { loaders: IDataloaders },
+    @AuthWorkspace() { id: workspaceId }: WorkspaceEntity,
+  ): Promise<ViewCallerPermissionsDTO> {
+    return context.loaders.viewCallerPermissionsLoader.load({
+      workspaceId,
+      view,
+    });
   }
 
   // A workspace-custom view can point at a standard object, so the label resolves against the object's application
@@ -265,14 +281,20 @@ export class ViewResolver {
         oauthClient: true,
         application: true,
       },
-      requiredPermissionFlags: [PermissionFlagType.LAYOUTS],
+      requiredPermissionFlags: [],
     }),
+    CustomPermissionGuard,
   )
   @UsePipes(ResolverValidationPipe)
   async upsertViewWidget(
     @Args('input') input: UpsertViewWidgetInput,
     @AuthWorkspace() { id: workspaceId }: WorkspaceEntity,
   ): Promise<ViewEntity> {
+    await this.pageLayoutAccessService.assertCanUpdateWidgetViewOrThrow({
+      widgetId: input.widgetId,
+      workspaceId,
+    });
+
     return await this.viewWidgetUpsertService.upsertViewWidget({
       input,
       workspaceId,

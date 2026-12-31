@@ -8,13 +8,6 @@
  */
 
 export type { AgentManifest } from './agentManifestType';
-export {
-  agentDatabaseEventTriggerSchema,
-  agentCronTriggerSchema,
-  agentAppEventTriggerSchema,
-  agentTriggerSchema,
-  agentTriggersSchema,
-} from './agentTriggerSchema';
 export type {
   AgentTriggerType,
   AgentTriggerConversationScope,
@@ -23,6 +16,7 @@ export type {
   AgentCronTrigger,
   AgentAppEventTrigger,
   AgentTrigger,
+  AgentDatabaseEventTriggerManifest,
   AgentTriggerManifest,
 } from './agentTriggerType';
 export { aiRunScopeSchema } from './aiRunScopeSchema';
@@ -55,12 +49,10 @@ export {
   APPLICATION_CAPABILITIES,
   isApplicationCapability,
 } from './applicationCapabilityType';
-export type {
-  KnownApplicationCategory,
-  ApplicationCategory,
-} from './applicationCategoryType';
+export type { ApplicationCategory } from './applicationCategoryType';
 export {
   APPLICATION_CATEGORIES,
+  MAX_APPLICATION_CATEGORIES,
   isKnownApplicationCategory,
 } from './applicationCategoryType';
 export { ApplicationHealthStatus } from './applicationHealthStatus';
@@ -140,6 +132,7 @@ export { MAX_APPLICATION_BILLING_OPERATION_CREDITS_PER_UNIT_MICRO } from './cons
 export { MAX_APPLICATION_BILLING_OPERATION_NAME_LENGTH } from './constants/MaxApplicationBillingOperationNameLength';
 export { MAX_APPLICATION_BILLING_PRICE_AMOUNT_CENTS } from './constants/MaxApplicationBillingPriceAmountCents';
 export { MAX_APP_MESSAGE_ATTACHMENTS_PER_MESSAGE } from './constants/MaxAppMessageAttachmentsPerMessage';
+export { MAX_TRIGGERS_PER_TARGET } from './constants/MaxTriggersPerTarget';
 export { MCP_APP_VIEW_ONLY_RESULT_META_KEY } from './constants/McpAppViewOnlyResultMetaKey';
 export { MINIMUM_UNIVERSAL_IDENTIFIER_UUID_VERSION } from './constants/MinimumUniversalIdentifierUuidVersion';
 export { NODE_ESM_CJS_BANNER } from './constants/NodeEsmCjsBanner';
@@ -152,6 +145,7 @@ export { SETTINGS_APPLICATION_CONNECTIONS_SECTION_ID } from './constants/Setting
 export { SETTINGS_GENERAL_TAB_ID } from './constants/SettingsGeneralTabId';
 export { SETTINGS_MENU_ITEM_SLUG_MAX_LENGTH } from './constants/SettingsMenuItemSlugMaxLength';
 export { SETTINGS_VARIABLES_TAB_ID } from './constants/SettingsVariablesTabId';
+export { SYSTEM_FIELD_NAMES } from './constants/SystemFieldNames';
 export { TRIGGER_DATABASE_EVENT_ACTIONS } from './constants/TriggerDatabaseEventActions';
 export { TRIGGER_TYPES } from './constants/TriggerTypes';
 export { TWENTY_PUBLIC_APP_UNIVERSAL_IDENTIFIERS } from './constants/TwentyPublicAppUniversalIdentifiers';
@@ -178,6 +172,8 @@ export { getFrontComponentUniversalIdentifier } from './deterministic-identifier
 export { getInboxChannelRoleUniversalIdentifier } from './deterministic-identifier/get-inbox-channel-role-universal-identifier.util';
 export { getIndexFieldUniversalIdentifier } from './deterministic-identifier/get-index-field-universal-identifier.util';
 export { getIndexUniversalIdentifier } from './deterministic-identifier/get-index-universal-identifier.util';
+export { getInitialViewFieldUniversalIdentifier } from './deterministic-identifier/get-initial-view-field-universal-identifier.util';
+export { getInitialViewUniversalIdentifier } from './deterministic-identifier/get-initial-view-universal-identifier.util';
 export { getLegacySettingsMenuItemUniversalIdentifier } from './deterministic-identifier/get-legacy-settings-menu-item-universal-identifier.util';
 export { getLogicFunctionTriggerUniversalIdentifier } from './deterministic-identifier/get-logic-function-trigger-universal-identifier.util';
 export { getLogicFunctionUniversalIdentifier } from './deterministic-identifier/get-logic-function-universal-identifier.util';
@@ -215,7 +211,6 @@ export {
   SYSTEM_VIEW_KEYS,
   getSystemViewUniversalIdentifier,
 } from './deterministic-identifier/get-system-view-universal-identifier.util';
-export { getViewFieldUniversalIdentifier } from './deterministic-identifier/get-view-field-universal-identifier.util';
 export { getViewFilterUniversalIdentifier } from './deterministic-identifier/get-view-filter-universal-identifier.util';
 export { getViewGroupUniversalIdentifier } from './deterministic-identifier/get-view-group-universal-identifier.util';
 export { getViewSortUniversalIdentifier } from './deterministic-identifier/get-view-sort-universal-identifier.util';
@@ -276,7 +271,6 @@ export type { InboxChannelManifest } from './inboxChannelManifestType';
 export type { InboxThreadRecordInput } from './inboxThreadRecordInputType';
 export type { IndexFieldManifest } from './indexFieldManifestType';
 export type { IndexManifest } from './indexManifestType';
-export type { InstalledApplicationManifest } from './installedApplicationManifestType';
 export { isAppEventTriggerManifestSettings } from './isAppEventTriggerManifestSettings';
 export { isApplicationBillingPrice } from './isApplicationBillingPrice';
 export { isApplicationBillingPriceAmount } from './isApplicationBillingPriceAmount';
@@ -435,6 +429,11 @@ export type {
 export type { ToolFrontComponentWithoutApprovalCard } from './toolFrontComponentWithoutApprovalCardType';
 export type { ToolTriggerSettings } from './toolTriggerSettingsType';
 export type {
+  RouteTriggerManifestSettings,
+  TriggerManifestDefinition,
+  LogicFunctionTriggerManifest,
+} from './triggerManifestType';
+export type {
   TriggerType,
   TriggerDatabaseEventAction,
   TriggerDatabaseEventSettings,
@@ -524,6 +523,7 @@ export { normalizeLegacyCompliantRoleManifest } from './utils/normalizeLegacyCom
 export { normalizeMcpServerManifest } from './utils/normalizeMcpServerManifest';
 export { normalizeMessagingProviderManifest } from './utils/normalizeMessagingProviderManifest';
 export { normalizeNavigationMenuItemManifest } from './utils/normalizeNavigationMenuItemManifest';
+export { resolveApplicationCategories } from './utils/resolveApplicationCategories';
 export { resolveApplicationPermissionGrant } from './utils/resolveApplicationPermissionGrant';
 export { resolveCreateGrant } from './utils/resolveCreateGrant';
 export {

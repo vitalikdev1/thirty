@@ -4,20 +4,19 @@ import { getEventSchemaConnectionPropertyName } from 'twenty-shared/application'
 import { isDefined } from 'twenty-shared/utils';
 
 import { useApplicationConnectedAccountSelectOptions } from '@/accounts/hooks/useApplicationConnectedAccountSelectOptions';
-import { AppMenuItemIcon } from '@/applications/components/AppMenuItemIcon';
-import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
+import { AppEventIcon } from '@/triggers/components/AppEventIcon';
 import { useAppEvents } from '@/triggers/hooks/useAppEvents';
-import { getAppEventSelectOptions } from '@/triggers/utils/getAppEventSelectOptions';
+import { type AppEvent } from '@/triggers/types/AppEvent';
 import { Select } from '@/ui/input/components/Select';
 import { GenericDropdownContentWidth } from '@/ui/layout/dropdown/constants/GenericDropdownContentWidth';
-import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
-
-type AppEvent = ReturnType<typeof useAppEvents>['appEvents'][number];
 
 type TriggerAppEventFieldsProps = {
   dropdownId: string;
   eventUniversalIdentifier: string;
   savedEventLabel?: string;
+  // Agents and functions only receive the events of their own application and Twenty's
+  emittingApplicationId?: string;
+  noAccountLabel?: string;
   connectedAccountId?: string;
   isReadOnly: boolean;
   onAppEventChange?: (appEvent: AppEvent) => void;
@@ -28,14 +27,15 @@ export const TriggerAppEventFields = ({
   dropdownId,
   eventUniversalIdentifier,
   savedEventLabel,
+  emittingApplicationId,
+  noAccountLabel,
   connectedAccountId,
   isReadOnly,
   onAppEventChange,
   onConnectedAccountIdChange,
 }: TriggerAppEventFieldsProps) => {
   const { t } = useLingui();
-  const { appEvents } = useAppEvents();
-  const currentWorkspace = useAtomStateValue(currentWorkspaceState);
+  const { appEvents, selectableAppEvents } = useAppEvents();
 
   const selectedAppEvent = appEvents.find(
     (event) => event.universalIdentifier === eventUniversalIdentifier,
@@ -59,20 +59,41 @@ export const TriggerAppEventFields = ({
       ? [{ label: t`Another member's account`, value: connectedAccountId }]
       : [];
 
-  const eventOptions = getAppEventSelectOptions({
-    appEvents,
-    currentWorkspace,
-  }).map(({ applicationId, ...option }) => ({
-    ...option,
-    LeftComponent: <AppMenuItemIcon applicationId={applicationId} />,
-  }));
+  const eventOptions = selectableAppEvents
+    .filter(
+      ({ applicationId, isSystemEvent }) =>
+        !isDefined(emittingApplicationId) ||
+        applicationId === emittingApplicationId ||
+        isSystemEvent,
+    )
+    .map((appEvent) => {
+      const sourceLabel = appEvent.isSystemEvent
+        ? t`System event`
+        : appEvent.applicationName;
 
-  // Keep a saved event visible while events load or after its app is removed
+      return {
+        label: appEvent.label,
+        value: appEvent.universalIdentifier,
+        contextualText: sourceLabel,
+        searchKeywords: [appEvent.label, sourceLabel]
+          .filter(isDefined)
+          .join(' '),
+        LeftComponent: <AppEventIcon appEvent={appEvent} />,
+      };
+    });
+
+  // Keep a saved event visible while events load, after its app is removed or when this member may not select it
+  const isSelectedEventListed = eventOptions.some(
+    ({ value }) => value === eventUniversalIdentifier,
+  );
   const selectedEventOptions =
-    isNonEmptyString(eventUniversalIdentifier) && !isDefined(selectedAppEvent)
+    isNonEmptyString(eventUniversalIdentifier) && !isSelectedEventListed
       ? [
           {
-            label: savedEventLabel ?? eventUniversalIdentifier,
+            label:
+              selectedAppEvent?.label ??
+              savedEventLabel ??
+              eventUniversalIdentifier,
             value: eventUniversalIdentifier,
           },
         ]
@@ -110,7 +131,10 @@ export const TriggerAppEventFields = ({
           fullWidth
           disabled={isReadOnly}
           value={connectedAccountId ?? ''}
-          emptyOption={{ label: t`Select an account`, value: '' }}
+          emptyOption={{
+            label: noAccountLabel ?? t`Select an account`,
+            value: '',
+          }}
           options={[
             ...connectedAccountOptions,
             ...selectedConnectedAccountOptions,
