@@ -62,7 +62,7 @@ describe('getSystemNotificationSettings', () => {
       {
         operatingSystem: 'mac',
         browserName: 'Safari',
-        settingsEntryName: 'Twenty',
+        settingsEntryName: 'Thirty',
         url: MAC_NOTIFICATION_SETTINGS_URL,
       },
     ],

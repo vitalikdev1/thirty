@@ -66,6 +66,14 @@ curl -fsS "https://api.telegram.org/bot$TELEGRAM_TOKEN/setWebhook" \
 
 Подключите [Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/). Задайте WA_PHONE_ID (Phone Number ID), WA_TOKEN с правом отправки, WA_APP_SECRET из настроек приложения и собственный WA_VERIFY_TOKEN. Проверьте доступность указанной WA_VERSION для приложения. В Meta укажите `https://crm.example.com/thirty/hooks/whatsapp` и тот же Verify Token. Подпишитесь на messages и подключите приложение к бизнес-аккаунту. Отправка свободного текста ограничена окном обслуживания клиента. Шаблоны сервис не отправляет.
 
+## Оформление Thirty
+
+Палитра [светлой и тёмной тем](../packages/twenty-front/src/modules/ui/theme/thirty.css) подключается после базовых стилей Twenty UI. Настройки рабочего пространства сохраняют приоритет для выбранного акцента и загруженного логотипа. Цвета [отдельного виджета переписки](inbox/style.css) задаются внутри iFrame.
+
+Исходник знака [«30»](../packages/twenty-front/public/images/thirty/mark.svg), PNG для браузера, уведомлений и установленных приложений лежат в [images/thirty](../packages/twenty-front/public/images/thirty/). При изменении знака обновите PNG, включая вариант maskable с полями. Для применения оформления пересоберите фронтенд форка. Изменения серверных подписей и метаданных OAuth требуют обновления сервера.
+
+После слияния проверьте `node --test thirty/branding.test.mjs`, затем откройте вход, боковое меню и переписку в обеих темах. Скрипт обновления сохраняет каталог thirty/ в корне. Файлы в packages/ участвуют в обычном слиянии, поэтому проверьте подключение темы и брендинг отдельно.
+
 ## Обновление Twenty
 
 Храните изменения форка в thirty/. В новом клоне один раз выполните `git remote add upstream https://github.com/twentyhq/twenty.git`. Перед обновлением сделайте резервные копии баз, выберите совместимый стабильный тег и проверьте инструкции Twenty по промежуточным миграциям.

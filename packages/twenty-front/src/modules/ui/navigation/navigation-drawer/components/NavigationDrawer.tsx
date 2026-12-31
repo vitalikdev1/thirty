@@ -57,6 +57,11 @@ const StyledAnimatedContainer = styled.div<{
 const StyledContainer = styled.div<{
   isExpanded?: boolean;
 }>`
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--thirty-frame) 36%, ${themeCssVariables.background.tertiary}),
+    ${themeCssVariables.background.tertiary} 30%
+  );
   box-sizing: border-box;
   display: flex;
   flex-direction: column;

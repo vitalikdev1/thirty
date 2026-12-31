@@ -12,6 +12,7 @@ import '@fontsource/inter/700.css';
 import 'twenty-ui/style.css';
 import 'twenty-ui/theme-light.css';
 import 'twenty-ui/theme-dark.css';
+import '@/ui/theme/thirty.css';
 import './index.css';
 // Christmas: remove with the theme
 import { christmasLoadStyles } from '@/christmas/utils/christmasLoadStyles';

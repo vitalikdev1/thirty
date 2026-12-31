@@ -4,7 +4,7 @@
 body {
   margin: 0;
   font: 14px/1.5 system-ui;
-  color: #24292f;
+  color: #102f29;
   background: white;
 }
 [hidden] {
@@ -104,9 +104,16 @@ button:disabled {
   opacity: 0.5;
 }
 nav button {
-  background: white;
+  background: transparent;
   color: inherit;
+  font-weight: 600;
   text-align: left;
+}
+nav small {
+  font-weight: 400;
+}
+a {
+  color: #2157ae;
 }
 nav button,
 small {
@@ -141,6 +148,44 @@ p {
 footer {
   color: #a83122;
   padding-inline: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    color-scheme: dark;
+    background: #102f29;
+    color: #f3fff8;
+  }
+  aside,
+  input,
+  textarea {
+    background: #092520;
+    color: inherit;
+    border-color: #295348;
+  }
+  header {
+    border-color: #295348;
+  }
+  nav button:hover,
+  p {
+    background: #1b483f;
+  }
+  nav button.active,
+  p.sent {
+    background: #193d57;
+  }
+  a,
+  small {
+    color: #c1e0d4;
+  }
+  #results button,
+  #unlink,
+  article button {
+    background: #092520;
+    color: #d5ff78;
+  }
+  footer {
+    color: #ffaba2;
+  }
 }
 @media (max-width: 540px) {
   header,

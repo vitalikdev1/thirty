@@ -7,13 +7,24 @@ import { WorkspaceSelectionFooter } from '@/auth/sign-in-up/components/Workspace
 import { SignInUpStep } from '@/auth/states/signInUpStepState';
 import { styled } from '@linaria/react';
 import { type JSX } from 'react';
+import { doNotTranslate } from 'twenty-shared/i18n';
 import { AppPath } from 'twenty-shared/types';
 import { themeCssVariables } from 'twenty-ui/theme';
 import { type PublicWorkspaceData } from '~/generated-metadata/graphql';
 
+const StyledBrand = styled.div`
+  align-items: center;
+  color: ${themeCssVariables.font.color.primary};
+  display: flex;
+  font-size: ${themeCssVariables.font.size.xl};
+  font-weight: ${themeCssVariables.font.weight.semiBold};
+  gap: ${themeCssVariables.spacing[5]};
+  letter-spacing: -0.03em;
+`;
+
 const StyledTitleContainer = styled.div`
   line-height: 1.2;
-  margin-top: ${themeCssVariables.spacing[10]};
+  margin-top: ${themeCssVariables.spacing[4]};
 `;
 
 const StyledFormContainer = styled.div`
@@ -44,12 +55,15 @@ export const SignInUpStandardContent = ({
   return (
     <StyledAuthContent>
       <AnimatedEaseIn>
-        <Logo
-          secondaryLogo={workspacePublicData?.logo}
-          placeholder={workspacePublicData?.displayName}
-          onClick={onClickOnLogo}
-          to={AppPath.SignInUp}
-        />
+        <StyledBrand>
+          <Logo
+            secondaryLogo={workspacePublicData?.logo}
+            placeholder={workspacePublicData?.displayName}
+            onClick={onClickOnLogo}
+            to={AppPath.SignInUp}
+          />
+          <span aria-hidden="true">{doNotTranslate('Thirty CRM')}</span>
+        </StyledBrand>
       </AnimatedEaseIn>
       <StyledTitleContainer>
         <Title animate>{title}</Title>

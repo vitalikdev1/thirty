@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Thirty CRM">
+  <rect width="128" height="128" rx="26" fill="#0b3029"/>
+  <path fill="#d5ff78" d="M14 34a15 15 0 0 1 15-15h70a15 15 0 0 1 15 15v49a15 15 0 0 1-15 15H54l-27 17V98a15 15 0 0 1-13-15z"/>
+  <path fill="none" stroke="#092520" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M32 39h24L41 56h5a12 12 0 1 1-12 17M72 51a12 12 0 0 1 24 0v16a12 12 0 0 1-24 0z"/>
+</svg>

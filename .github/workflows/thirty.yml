@@ -20,4 +20,5 @@ jobs:
       - run: grep -F 'x-twenty-session-cookie' packages/twenty-shared/src/constants/SessionCookieOptInHeaderName.ts
       - run: grep -F '__Host-twenty-session' packages/twenty-server/src/engine/core-modules/user-session/constants/user-session-secure-cookie-name.constant.ts
       - run: node --check thirty/inbox/app.js
+      - run: node --test thirty/branding.test.mjs
       - run: node --test thirty/inbox/inbox.test.mjs

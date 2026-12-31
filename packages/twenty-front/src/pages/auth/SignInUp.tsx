@@ -48,7 +48,10 @@ const StyledLoaderContainer = styled.div`
 `;
 
 const StyledBackground = styled.div`
-  background: ${themeCssVariables.background.secondary};
+  background:
+    radial-gradient(ellipse at center, ${themeCssVariables.background.secondary} 28%, transparent 76%),
+    radial-gradient(circle, var(--thirty-grid) 1px, transparent 1px) 0 0 / 20px 20px,
+    linear-gradient(135deg, ${themeCssVariables.background.tertiary}, var(--thirty-frame));
   display: flex;
   flex-direction: column;
   height: calc(100dvh / var(--t-zoom, 1));
@@ -126,7 +129,7 @@ export const SignInUp = () => {
     }
 
     if (isGlobalScope) {
-      return t`Welcome to Twenty`;
+      return t`Welcome to Thirty`;
     }
 
     const workspaceName = workspacePublicData?.displayName;

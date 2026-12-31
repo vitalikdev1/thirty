@@ -1,0 +1,78 @@
+/* Keep the fork palette outside the generated Twenty UI styles. */
+.light {
+  --t-background-primary: #ffffff;
+  --t-background-secondary: #f5faf7;
+  --t-background-tertiary: #e4f3ec;
+  --t-background-quaternary: #d3eae0;
+  --t-background-inverted-primary: #0b3029;
+  --t-background-inverted-secondary: #235246;
+  --t-font-color-primary: #102f29;
+  --t-font-color-secondary: #42635b;
+  --t-font-color-tertiary: #587168;
+  --t-font-color-light: #789389;
+  --t-font-color-extra-light: #adc6bc;
+  --t-border-color-strong: #b7cfc6;
+  --t-border-color-medium: #d0e3db;
+  --t-border-color-light: #e4eee9;
+  --t-color-blue3: #e5efff;
+  --t-color-blue5: #c4d9ff;
+  --t-color-blue9: #245cd1;
+  --t-color-blue10: #1d4eb6;
+  --t-color-blue11: #184596;
+  --t-color-blue12: #113579;
+  --thirty-grid: #23524626;
+  --thirty-frame: #a8d7c6;
+  --thirty-highlight: #d5ff78;
+}
+
+.dark {
+  --t-background-primary: #102f29;
+  --t-background-secondary: #123d34;
+  --t-background-tertiary: #092520;
+  --t-background-quaternary: #1b483f;
+  --t-background-inverted-primary: #f3fff8;
+  --t-background-inverted-secondary: #c3ded3;
+  --t-font-color-primary: #f3fff8;
+  --t-font-color-secondary: #c1e0d4;
+  --t-font-color-tertiary: #99bdb0;
+  --t-font-color-light: #779e90;
+  --t-font-color-extra-light: #53766a;
+  --t-font-color-inverted: #092520;
+  --t-border-color-strong: #497669;
+  --t-border-color-medium: #295348;
+  --t-border-color-light: #20463d;
+  --t-color-blue3: #193d57;
+  --t-color-blue5: #24517b;
+  --t-color-blue9: #3668d6;
+  --t-color-blue10: #245cd1;
+  --t-color-blue11: #abbfff;
+  --t-color-blue12: #dbe8ff;
+  --thirty-grid: #a8d7c629;
+  --thirty-frame: #16463d;
+  --thirty-highlight: #d5ff78;
+}
+
+.light,
+.dark {
+  --t-accent-primary: var(--t-color-blue5);
+  --t-accent-secondary: var(--t-color-blue5);
+  --t-accent-tertiary: var(--t-color-blue3);
+  --t-accent-accent3: var(--t-color-blue3);
+  --t-accent-accent5: var(--t-color-blue5);
+  --t-accent-accent9: var(--t-color-blue9);
+  --t-accent-accent10: var(--t-color-blue10);
+  --t-accent-accent11: var(--t-color-blue11);
+  --t-accent-accent12: var(--t-color-blue12);
+  --t-gray-scale-gray1: var(--t-background-primary);
+  --t-gray-scale-gray2: var(--t-background-secondary);
+  --t-gray-scale-gray4: var(--t-background-tertiary);
+  --t-gray-scale-gray5: var(--t-background-quaternary);
+  --t-gray-scale-gray6: var(--t-border-color-strong);
+  --t-gray-scale-gray11: var(--t-font-color-secondary);
+  --t-gray-scale-gray12: var(--t-font-color-primary);
+}
+
+::selection {
+  color: #092520;
+  background: var(--thirty-highlight);
+}

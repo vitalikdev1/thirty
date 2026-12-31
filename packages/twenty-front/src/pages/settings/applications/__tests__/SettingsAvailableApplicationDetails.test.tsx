@@ -170,10 +170,10 @@ describe('SettingsAvailableApplicationDetails', () => {
 
     expect(screen.queryByText(NOT_LISTED_WARNING)).not.toBeInTheDocument();
     expect(
-      screen.getByText('The base data model every Twenty workspace runs on.'),
+      screen.getByText('The base data model every Thirty workspace runs on.'),
     ).toBeInTheDocument();
     expect(screen.getByTestId('markdown-renderer')).toHaveTextContent(
-      'Every Twenty workspace starts with this app.',
+      'Every Thirty workspace starts with this app.',
     );
   });
 

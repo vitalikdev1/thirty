@@ -1,4 +1,5 @@
 import { Helmet } from '@dr.pogodin/react-helmet';
+import { doNotTranslate } from 'twenty-shared/i18n';
 
 import { useWorkspaceSurface } from '@/ui/layout/hooks/useWorkspaceSurface';
 
@@ -13,9 +14,15 @@ export const PageTitle = (props: PageTitleProps) => {
     return null;
   }
 
+  const productName = doNotTranslate('Thirty CRM');
+  const title =
+    props.title && props.title !== productName
+      ? `${props.title} · ${productName}`
+      : productName;
+
   return (
     <Helmet>
-      <title>{props.title}</title>
+      <title>{title}</title>
     </Helmet>
   );
 };

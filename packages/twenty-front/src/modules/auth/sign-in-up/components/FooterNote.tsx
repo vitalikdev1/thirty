@@ -68,7 +68,7 @@ export const FooterNote = () => {
     return (
       <StyledCopyContainer>
         <Trans>
-          By using Twenty, you agree to the{' '}
+          By using Thirty, you agree to the{' '}
           <a
             href={getTwentyWebsiteUrl(i18n.locale, 'terms')}
             target="_blank"
