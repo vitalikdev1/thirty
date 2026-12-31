@@ -1,0 +1,9 @@
+{$CRM_DOMAIN} {
+	redir /thirty /thirty/ 308
+	handle_path /thirty/* {
+		reverse_proxy inbox:8787
+	}
+	handle {
+		reverse_proxy server:3000
+	}
+}

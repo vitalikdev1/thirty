@@ -3,3 +3,6 @@
 **/node_modules
 .nx/cache
 packages/twenty-server/.env
+thirty/deploy/
+thirty/inbox/.env
+thirty/inbox/*.sqlite*

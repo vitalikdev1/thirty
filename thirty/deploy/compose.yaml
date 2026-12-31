@@ -1,0 +1,122 @@
+name: thirty
+
+x-crm: &crm
+  image: thirty-local:${THIRTY_TAG:-local}
+  pull_policy: never
+  restart: unless-stopped
+  volumes:
+    - files:/app/packages/twenty-server/.local-storage
+
+x-env: &env
+  SERVER_URL: https://${CRM_DOMAIN:?Set CRM_DOMAIN}
+  PG_DATABASE_URL: postgres://postgres:${PG_DATABASE_PASSWORD:?Set PG_DATABASE_PASSWORD}@db:5432/default
+  REDIS_URL: redis://redis:6379
+  STORAGE_TYPE: local
+  ENCRYPTION_KEY: ${ENCRYPTION_KEY:?Set ENCRYPTION_KEY}
+
+services:
+  server:
+    <<: *crm
+    build:
+      context: ../..
+      dockerfile: packages/twenty-docker/twenty/Dockerfile
+      target: twenty
+      args:
+        APP_VERSION: ${APP_VERSION:?Set APP_VERSION}
+    stop_grace_period: 120s
+    environment:
+      <<: *env
+      NODE_PORT: 3000
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:3000/healthz"]
+      interval: 10s
+      timeout: 5s
+      start_period: 120s
+      retries: 20
+
+  worker:
+    <<: *crm
+    command: ["yarn", "worker:prod"]
+    environment:
+      <<: *env
+      DISABLE_DB_MIGRATIONS: "true"
+      DISABLE_CRON_JOBS_REGISTRATION: "true"
+    depends_on:
+      server:
+        condition: service_healthy
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: default
+      POSTGRES_PASSWORD: ${PG_DATABASE_PASSWORD:?Set PG_DATABASE_PASSWORD}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "default"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:8
+    restart: unless-stopped
+    command: ["redis-server", "--maxmemory-policy", "noeviction", "--appendonly", "yes"]
+    volumes:
+      - redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      CRM_DOMAIN: ${CRM_DOMAIN:?Set CRM_DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy-config:/config
+    depends_on:
+      server:
+        condition: service_healthy
+
+  inbox:
+    profiles: [messengers]
+    image: node:24-alpine
+    user: node
+    restart: unless-stopped
+    working_dir: /app
+    env_file: ./inbox.env
+    environment:
+      CRM_ORIGIN: https://${CRM_DOMAIN:?Set CRM_DOMAIN}
+      DATABASE: /data/inbox.sqlite
+    command:
+      - node
+      - --input-type=module
+      - -e
+      - "import { createInbox } from './server.mjs'; createInbox(process.env).listen(8787, '0.0.0.0');"
+    volumes:
+      - ../inbox:/app:ro
+      - ./data:/data
+    depends_on:
+      server:
+        condition: service_healthy
+
+volumes:
+  files:
+  postgres:
+  redis:
+  certificates:
+  caddy-config:
