@@ -2825,10 +2825,10 @@ msgstr "הוחזר בתאריך"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "העבר את החברות, אנשי הקשר והעסקאות שלך מכל ייצוא CRM."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: E5F8Jk
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "צרף את הצוות שלך ל-Twenty."
+msgid "Bring your team into Thirty."
+msgstr ""
 
 #. js-lingui-id: crVaxa
 #: src/engine/metadata-modules/permission-flag/constants/standard-permission-flag-definitions.constant.ts

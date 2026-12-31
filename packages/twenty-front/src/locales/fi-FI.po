@@ -3246,10 +3246,10 @@ msgstr "Lisää Twenty MCP -palvelin LibreChat-konfiguraatiotiedostoosi."
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Lisää Twenty-etäpalvelin LM Studion asennuslinkillä."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 7NyBNY
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Lisää nämä tietueet DNS-palveluntarjoajallesi. Twenty tarkistaa ne automaattisesti."
+msgid "Add these records at your DNS provider. Thirty checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5706,10 +5706,10 @@ msgstr "Luo automaattisesti henkilötietueita viestejä vastaanottaessa tai läh
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Asenna tämä sovellus automaattisesti jokaiseen uuteen työtilaan"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: fDNcjS
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty valitsee automaattisesti tälle tilalle."
+msgid "Automatically selected by Thirty for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -6403,10 +6403,10 @@ msgstr "tekijä: {author}"
 msgid "by {trimmedAuthor}"
 msgstr "tekijä: {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: tEEdd9
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Käyttämällä Twentyä hyväksyt <0>käyttöehdot</0> ja <1>tietosuojakäytännön</1>."
+msgid "By using Thirty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr ""
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7119,10 +7119,10 @@ msgstr "Muutosloki"
 msgid "Changes"
 msgstr "Muutokset"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: lhNQeJ
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Muutokset tallennettu. Päivitä avoinna olevat Twenty-välilehdet, jotta päivitetyt käyttöoikeudet tulevat voimaan. Päivittäminen lopettaa käynnissä olevat puhelut ja tallennukset."
+msgid "Changes saved. Reload open Thirty tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr ""
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -9418,10 +9418,10 @@ msgstr "Laske kaikki"
 msgid "Count by"
 msgstr "Laske kentän mukaan"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: dPXef5
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Laske napsautukset ohjaamalla kampanjalinkit Twentyn kautta ennen alkuperäistä sivua."
+msgid "Count clicks by routing campaign links through Thirty before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -10549,6 +10549,11 @@ msgstr "Koontinäytön pienoisohjelma"
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
 msgid "Dashboard widget · Sample data"
 msgstr "Koontinäytön pienoissovellus · Mallitiedot"
+
+#. js-lingui-id: Tqv050
+#: src/modules/settings/roles/role-permissions/permission-flags/constants/SettingsRoleItemTypes.ts
+msgid "Dashboards and pages"
+msgstr ""
 
 #. js-lingui-id: HKH+W+
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -14047,10 +14052,10 @@ msgstr "Jokainen palveluntarjoaja, joka käsittelee tietojasi"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Jokainen tavallinen kohde noudattaa kaikkien kohteiden käyttöoikeutta. Edistyneillä kohteilla on omat käyttöoikeutensa, jotka näkyvät suodattimessa."
 
-#. js-lingui-id: SpXUci
+#. js-lingui-id: fHeV/j
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
 msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"Every Thirty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
 "\n"
 "## ✨ What you get\n"
 "\n"
@@ -14070,25 +14075,6 @@ msgid ""
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Jokaisessa Twenty-työtilassa on aluksi tämä sovellus. Se määrittää CRM:si rakenteen: keskeiset objektit, niiden suhteet toisiinsa sekä näkymät ja tietuesivut, joissa tiimisi työskentelee. Marketplace-sovellukset, tekoälyagentit ja omat mukautuksesi rakentuvat kaikki sen päälle.\n"
-"\n"
-"## ✨ Mitä saat\n"
-"\n"
-"- **Henkilöt ja yritykset**: yhteystietosi ja tilit, joihin ne kuuluvat\n"
-"- **Mahdollisuudet**: myyntiputkesi vaihe vaiheelta\n"
-"- **Muistiinpanot ja tehtävät**: mihin tahansa tietueeseen liitetyt aktiviteetit ja jatkotoimet\n"
-"- **Sähköpostit ja kalenteritapahtumat**: synkronoitu yhdistetyiltä tileiltäsi ja linkitetty oikeisiin tietueisiin\n"
-"- **Työnkulut ja koontinäytöt**: tietojesi automatisointi ja raportointi\n"
-"\n"
-"## 📌 Hyvä tietää\n"
-"\n"
-"- Asennettu jokaiseen työtilaan, ja Twenty ylläpitää sitä\n"
-"- Ei voi poistaa: muu työtila rakentuu sen päälle\n"
-"- Omat objektisi, kenttäsi ja asettelusi ovat **Mukautettu**-sovelluksessa\n"
-"\n"
-"## 💳 Laskutus\n"
-"\n"
-"**Ilmainen**: ei krediittejä, ei käytön mittausta."
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -14130,7 +14116,7 @@ msgstr "Kaikki"
 msgid "Everything else"
 msgstr ""
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: qFsbUF
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -14145,29 +14131,12 @@ msgid ""
 "\n"
 "- Created with your workspace and unique to it\n"
 "- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
+"- Customizations you make from the Thirty interface are saved here automatically\n"
 "\n"
 "## 💳 Billing\n"
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Kaikki, minkä rakennat suoraan tähän työtilaan, sijaitsee täällä. Jokainen objekti, kenttä, näkymä tai automaatio, jonka lisäät Standard-sovelluksen päälle, ryhmitellään Customin alle, joten skeemamuutokset, käyttöliittymämuutokset ja työtilakohtainen logiikka pysyvät yhdessä paikassa.\n"
-"\n"
-"## ✨ Mitä saat\n"
-"\n"
-"- **Mukautetut objektit ja kentät**: oma tietomallisi standardiobjektien rinnalla\n"
-"- **Näkymät, navigointikohdat ja tietueasettelut**: näytöt, jotka muokkaavat tiimisi työskentelytapaa\n"
-"- **Logiikkafunktiot, käyttöliittymäkomponentit ja agentit**: tälle työtilalle ominaiset automaatiot ja laajennukset\n"
-"\n"
-"## 📌 Hyvä tietää\n"
-"\n"
-"- Luotu työtilasi yhteydessä ja yksilöllinen sille\n"
-"- Ei voi poistaa asennusta: se sisältää työtilasi mukautukset\n"
-"- Twenty-käyttöliittymässä tekemäsi mukautukset tallennetaan tänne automaattisesti\n"
-"\n"
-"## 💳 Laskutus\n"
-"\n"
-"**Ilmainen**: ei krediittejä, ei käyttöperusteista laskutusta."
 
 #. js-lingui-id: YkRdXs
 #: src/modules/settings/roles/role-permissions/visibility/utils/getRoleVisibilityItems.ts
@@ -16344,10 +16313,10 @@ msgstr "Hanki Organisaatio"
 msgid "Get Organization Key"
 msgstr "Hanki Organisaatio-avain"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: FxHbE6
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
-msgid "Get push notifications on this device when you are not looking at Twenty"
-msgstr "Saat push-ilmoituksia tälle laitteelle, kun et katso Twentyä"
+msgid "Get push notifications on this device when you are not looking at Thirty"
+msgstr ""
 
 #. js-lingui-id: NXEW3h
 #: src/pages/onboarding/InviteTeam.tsx
@@ -17575,10 +17544,10 @@ msgstr "Tuo vain valitut kansiot/tunnisteet"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Tuo tai lisää MCP-määritys JetBrainsin asetuksista."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: K87NwV
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Tuo liitetyt tiedostot Twentyyn. Selvitä, mitä tietueita ne sisältävät, ja muokkaa työtila niiden ympärille: käytä sopivat objektit ja kentät uudelleen, lisää puuttuvat ja luo sitten tietueet sekä linkitä ne toisiinsa."
+msgid "Import the attached files into Thirty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -20211,10 +20180,10 @@ msgstr "Pienin ensin"
 msgid "M"
 msgstr "milj."
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: mZANiP
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
-msgstr "macOS voi estää ilmoitukset, vaikka {browserLabel} sallii Twentyn. Avaa Ilmoitukset, valitse {settingsEntryLabel} ja ota Salli ilmoitukset käyttöön. Jos Keskittyminen on käytössä, poista se käytöstä. Lähetä sitten testi."
+msgid "macOS can block notifications even when {browserLabel} allows Thirty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+msgstr ""
 
 #. js-lingui-id: MsaCqr
 #: src/modules/settings/accounts/components/SettingsAccountsConnectionForm.tsx
@@ -21031,10 +21000,10 @@ msgstr "Malli on pakollinen"
 msgid "Model tier · switches to an allowed model"
 msgstr "Mallitason vaihto · vaihtaa sallittuun malliin"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: eckQaG
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Malli, jota käytetään keskustellessasi Twentyn kanssa"
+msgid "Model used when you chat with Thirty"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -24976,10 +24945,10 @@ msgstr "Sivun asettelut"
 msgid "Page name"
 msgstr "Sivun nimi"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Sivua ei löydy | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: 2OTzV/
 #: src/modules/side-panel/pages/email-block-settings/components/SidePanelEmailPageStylePage.tsx
@@ -32700,10 +32669,10 @@ msgstr "Liittyvien tietueiden tai ehdon täyttävien tietueiden numerokentän ke
 msgid "The AWS region for Bedrock"
 msgstr "AWS-alue Bedrockille"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: /ztL0k
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Perustietomalli, jolla jokainen Twenty-työtila toimii."
+msgid "The base data model every Thirty workspace runs on."
+msgstr ""
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -33251,6 +33220,27 @@ msgstr "kolmas"
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
 msgid "Third"
 msgstr "Kolmas"
+
+#. js-lingui-id: bezD/z
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Thirty"
+msgstr ""
+
+#. js-lingui-id: M7RG/x
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Thirty adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: NX97GZ
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Thirty fields"
+msgstr ""
+
+#. js-lingui-id: RMCVOU
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Thirty fills each level with the best model that meets your requirements"
+msgstr ""
 
 #. js-lingui-id: 7rdgqz
 #: src/modules/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions.ts
@@ -34702,31 +34692,10 @@ msgstr "Muuttaa arvon true arvoksi false ja arvon false arvoksi true."
 msgid "Turquoise"
 msgstr "Turkoosi"
 
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Twenty"
-msgstr "Twenty"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty lisää ihmiset, joille lähetät sähköpostia ja joita tapaat, ja pitää heidän tietonsa ajan tasalla ilman manuaalista tietojen syöttämistä."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty-kentät"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty täyttää jokaisen tason parhaalla vaatimuksiasi vastaavalla mallilla"
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -37163,10 +37132,10 @@ msgstr "Henkilökohtaisen tekoälyn viikoittainen käyttöraja on saavutettu. K�
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: yuS4wP
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Tervetuloa Twentyyn"
+msgid "Welcome to Thirty"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -37523,10 +37492,10 @@ msgstr "Epäonnistuu"
 msgid "Will get this email"
 msgstr "Saa tämän sähköpostin"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: bOdmad
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "Windows voi estää {browserLabel}-selaimen, vaikka Twenty on sallittu. Avaa Ilmoitukset, ota {settingsEntryLabel} käyttöön ja poista Älä häiritse käytöstä. Lähetä sitten testi."
+msgid "Windows can block {browserLabel} even when Thirty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr ""
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -38363,10 +38332,10 @@ msgstr "selaimesi"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Selaimesi sulki pyynnön tai näytti sen kuvakkeena osoiterivillä. Napsauta kuvaketta ja valitse Salli, jatka sitten."
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: L2L5Pd
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "Selaimesi pyytää lupaa näyttää Twenty-ilmoituksia. Valitse Salli."
+msgid "Your browser will ask to show notifications from Thirty. Choose Allow."
+msgstr ""
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -38587,10 +38556,10 @@ msgstr "Tilauksesi määritys ei valmistunut."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Tilauksesi tila on: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: UO8wDY
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "Järjestelmäsi voi estää {browserLabel}-selaimen, vaikka Twenty on sallittu. Salli {browserLabel}-selaimen ilmoitukset järjestelmäasetuksissa ja lähetä sitten testi."
+msgid "Your system can block {browserLabel} even when Thirty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr ""
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts

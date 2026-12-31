@@ -3246,10 +3246,10 @@ msgstr "將 Twenty MCP 伺服器新增到您的 LibreChat 設定檔。"
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "使用 LM Studio 的安裝連結新增 Twenty 遠端伺服器。"
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 7NyBNY
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "在您的 DNS 供應商新增這些記錄。Twenty 會自動檢查它們。"
+msgid "Add these records at your DNS provider. Thirty checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5706,10 +5706,10 @@ msgstr "接收或發送電子郵件時自動創建人員記錄"
 msgid "Automatically install this app on every newly created workspace"
 msgstr "在每個新建立的工作區自動安裝此應用程式"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: fDNcjS
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty 會自動為此模式選擇。"
+msgid "Automatically selected by Thirty for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -6403,10 +6403,10 @@ msgstr "由 {author}"
 msgid "by {trimmedAuthor}"
 msgstr "由 {trimmedAuthor} 建立"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: tEEdd9
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "使用 Twenty 即表示您同意<0>服務條款</0>和<1>隱私權政策</1>。"
+msgid "By using Thirty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr ""
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7119,10 +7119,10 @@ msgstr "變更日誌"
 msgid "Changes"
 msgstr "更改"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: lhNQeJ
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "變更已儲存。重新載入已開啟的 Twenty 分頁以套用更新後的權限。重新載入會結束進行中的通話和錄音。"
+msgid "Changes saved. Reload open Thirty tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr ""
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -9418,10 +9418,10 @@ msgstr "計數所有"
 msgid "Count by"
 msgstr "計數依據"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: dPXef5
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "在前往原始頁面前，透過 Twenty 轉送行銷活動連結以計算點擊次數。"
+msgid "Count clicks by routing campaign links through Thirty before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -10549,6 +10549,11 @@ msgstr "儀表板小工具"
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
 msgid "Dashboard widget · Sample data"
 msgstr "儀表板小工具 · 範例資料"
+
+#. js-lingui-id: Tqv050
+#: src/modules/settings/roles/role-permissions/permission-flags/constants/SettingsRoleItemTypes.ts
+msgid "Dashboards and pages"
+msgstr ""
 
 #. js-lingui-id: HKH+W+
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -14047,10 +14052,10 @@ msgstr "每個處理您資料的供應商"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "每個一般物件皆遵循所有物件存取權。進階物件有自己的存取權，並以篩選條件顯示。"
 
-#. js-lingui-id: SpXUci
+#. js-lingui-id: fHeV/j
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
 msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"Every Thirty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
 "\n"
 "## ✨ What you get\n"
 "\n"
@@ -14070,25 +14075,6 @@ msgid ""
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"每個 Twenty 工作區都以此應用程式為起點。它定義您的 CRM 結構：核心物件、它們彼此的關聯方式，以及您的團隊使用的檢視和記錄頁面。Marketplace 應用程式、AI 代理程式和您自己的自訂功能都建立於此之上。\n"
-"\n"
-"## ✨ 您將取得的內容\n"
-"\n"
-"- **人員與公司**：您的聯絡人及其所屬的帳戶\n"
-"- **商機**：您的銷售管道，逐步推進\n"
-"- **筆記與任務**：附加至任何記錄的活動和後續追蹤\n"
-"- **電子郵件與行事曆事件**：從您已連線的帳戶同步，並連結至正確的記錄\n"
-"- **工作流程與儀表板**：以您的資料為基礎的自動化和報表\n"
-"\n"
-"## 📌 須知\n"
-"\n"
-"- 已安裝於每個工作區，並由 Twenty 維護\n"
-"- 無法解除安裝：工作區的其餘部分皆建立於此之上\n"
-"- 您自己的物件、欄位和版面配置位於 **自訂** 應用程式中\n"
-"\n"
-"## 💳 計費\n"
-"\n"
-"**免費**：無點數，無計量。"
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -14130,7 +14116,7 @@ msgstr "所有內容"
 msgid "Everything else"
 msgstr ""
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: qFsbUF
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -14145,29 +14131,12 @@ msgid ""
 "\n"
 "- Created with your workspace and unique to it\n"
 "- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
+"- Customizations you make from the Thirty interface are saved here automatically\n"
 "\n"
 "## 💳 Billing\n"
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"您直接在此工作區中建立的所有內容都位於此處。您在標準應用程式之上新增的每個物件、欄位、檢視或自動化都會歸類於「自訂」，因此您的結構描述變更、介面變更及工作區專屬邏輯都會集中在同一處。\n"
-"\n"
-"## ✨ 您將獲得\n"
-"\n"
-"- **自訂物件和欄位**：您自己的資料模型，與標準物件並列\n"
-"- **檢視、導覽項目和記錄版面配置**：塑造團隊工作方式的畫面\n"
-"- **邏輯函式、前端元件和代理程式**：此工作區專屬的自動化和擴充功能\n"
-"\n"
-"## 📌 須知\n"
-"\n"
-"- 與您的工作區一同建立，且為其專有\n"
-"- 無法解除安裝：其中包含您工作區的自訂項目\n"
-"- 您從 Twenty 介面進行的自訂會自動儲存在此處\n"
-"\n"
-"## 💳 計費\n"
-"\n"
-"**免費**：無點數、無計量。"
 
 #. js-lingui-id: YkRdXs
 #: src/modules/settings/roles/role-permissions/visibility/utils/getRoleVisibilityItems.ts
@@ -16344,10 +16313,10 @@ msgstr "取得組織方案"
 msgid "Get Organization Key"
 msgstr "取得組織金鑰"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: FxHbE6
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
-msgid "Get push notifications on this device when you are not looking at Twenty"
-msgstr "當您未查看 Twenty 時，在此裝置上接收推播通知"
+msgid "Get push notifications on this device when you are not looking at Thirty"
+msgstr ""
 
 #. js-lingui-id: NXEW3h
 #: src/pages/onboarding/InviteTeam.tsx
@@ -17575,10 +17544,10 @@ msgstr "僅匯入選定的資料夾/標籤"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "從 JetBrains 設定中匯入或新增 MCP 設定。"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: K87NwV
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "將附加檔案匯入 Twenty。判斷其中包含哪些記錄，並據此塑造工作區：重複使用適用的物件和欄位，新增缺少的項目，然後建立記錄並將其連結在一起。"
+msgid "Import the attached files into Thirty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -20211,10 +20180,10 @@ msgstr "最低優先"
 msgid "M"
 msgstr "百萬"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: mZANiP
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
-msgstr "即使 {browserLabel} 允許 Twenty，macOS 仍可能封鎖通知。開啟「通知」，選取 {settingsEntryLabel}，然後開啟「允許通知」。如果已開啟「專注模式」，請將其關閉。然後傳送測試通知。"
+msgid "macOS can block notifications even when {browserLabel} allows Thirty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+msgstr ""
 
 #. js-lingui-id: MsaCqr
 #: src/modules/settings/accounts/components/SettingsAccountsConnectionForm.tsx
@@ -21031,10 +21000,10 @@ msgstr "模型為必填"
 msgid "Model tier · switches to an allowed model"
 msgstr "模型層級 · 切換至允許的模型"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: eckQaG
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "您與 Twenty 聊天時使用的模型"
+msgid "Model used when you chat with Thirty"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -24976,10 +24945,10 @@ msgstr "頁面佈局"
 msgid "Page name"
 msgstr "頁面名稱"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "找不到頁面 | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: 2OTzV/
 #: src/modules/side-panel/pages/email-block-settings/components/SidePanelEmailPageStylePage.tsx
@@ -32700,10 +32669,10 @@ msgstr "關聯記錄中數字欄位的平均值，或符合條件之記錄的平
 msgid "The AWS region for Bedrock"
 msgstr "Bedrock 的 AWS 區域"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: /ztL0k
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "每個 Twenty 工作區所使用的基礎資料模型。"
+msgid "The base data model every Thirty workspace runs on."
+msgstr ""
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -33251,6 +33220,27 @@ msgstr "第三"
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
 msgid "Third"
 msgstr "第三"
+
+#. js-lingui-id: bezD/z
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Thirty"
+msgstr ""
+
+#. js-lingui-id: M7RG/x
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Thirty adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: NX97GZ
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Thirty fields"
+msgstr ""
+
+#. js-lingui-id: RMCVOU
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Thirty fills each level with the best model that meets your requirements"
+msgstr ""
 
 #. js-lingui-id: 7rdgqz
 #: src/modules/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions.ts
@@ -34702,31 +34692,10 @@ msgstr "將 true 轉為 false，並將 false 轉為 true。"
 msgid "Turquoise"
 msgstr "綠松石色"
 
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Twenty"
-msgstr "Twenty"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty 會新增您寄送電子郵件和會面的對象，並且無需手動輸入資料即可讓他們的資訊保持最新。"
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty 雲端"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty 欄位"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty 會為每個層級配置最符合您需求的最佳模型"
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -37163,10 +37132,10 @@ msgstr "已達每週個人 AI 使用上限。現正使用工作區點數。"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: yuS4wP
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "歡迎來到 Twenty"
+msgid "Welcome to Thirty"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -37523,10 +37492,10 @@ msgstr "將會失敗"
 msgid "Will get this email"
 msgstr "將收到此電子郵件"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: bOdmad
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "即使已允許 Twenty，Windows 仍可能封鎖 {browserLabel}。開啟「通知」，開啟 {settingsEntryLabel}，並關閉「勿擾模式」。然後傳送測試通知。"
+msgid "Windows can block {browserLabel} even when Thirty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr ""
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -38363,10 +38332,10 @@ msgstr "您的瀏覽器"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "您的瀏覽器已關閉請求，或將其顯示為網址列中的圖示。點擊該圖示並選擇「允許」，然後繼續。"
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: L2L5Pd
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "您的瀏覽器將詢問是否顯示來自 Twenty 的通知。請選擇「允許」。"
+msgid "Your browser will ask to show notifications from Thirty. Choose Allow."
+msgstr ""
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -38587,10 +38556,10 @@ msgstr "您的訂閱設定未完成。"
 msgid "Your subscription status is: {statusLabel}"
 msgstr "您的訂閱狀態為：{statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: UO8wDY
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "即使已允許 Twenty，您的系統仍可能封鎖 {browserLabel}。請在系統設置中允許 {browserLabel} 的通知，然後傳送測試通知。"
+msgid "Your system can block {browserLabel} even when Thirty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr ""
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts

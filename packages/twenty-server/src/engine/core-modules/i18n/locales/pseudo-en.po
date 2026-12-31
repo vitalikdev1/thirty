@@ -2820,9 +2820,9 @@ msgstr ""
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr ""
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: E5F8Jk
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
+msgid "Bring your team into Thirty."
 msgstr ""
 
 #. js-lingui-id: crVaxa

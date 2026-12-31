@@ -3246,10 +3246,10 @@ msgstr "Fügen Sie den Twenty-MCP-Server zu Ihrer LibreChat-Konfigurationsdatei 
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Fügen Sie den Twenty-Remote-Server mit dem Installationslink von LM Studio hinzu."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 7NyBNY
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Fügen Sie diese Einträge bei Ihrem DNS-Anbieter hinzu. Twenty überprüft sie automatisch."
+msgid "Add these records at your DNS provider. Thirty checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5706,10 +5706,10 @@ msgstr "Automatisch Personendatensätze erstellen beim Empfangen oder Senden von
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Diese App automatisch in jedem neu erstellten Arbeitsbereich installieren"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: fDNcjS
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Wird von Twenty automatisch für diesen Modus ausgewählt."
+msgid "Automatically selected by Thirty for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -6403,10 +6403,10 @@ msgstr "von {author}"
 msgid "by {trimmedAuthor}"
 msgstr "von {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: tEEdd9
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Durch die Nutzung von Twenty stimmst du den <0>Nutzungsbedingungen</0> und der <1>Datenschutzerklärung</1> zu."
+msgid "By using Thirty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr ""
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7119,10 +7119,10 @@ msgstr "Änderungsprotokoll"
 msgid "Changes"
 msgstr "Änderungen"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: lhNQeJ
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Änderungen gespeichert. Laden Sie geöffnete Twenty-Tabs neu, um die aktualisierten Berechtigungen anzuwenden. Durch das Neuladen werden aktive Anrufe und Aufzeichnungen beendet."
+msgid "Changes saved. Reload open Thirty tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr ""
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -9418,10 +9418,10 @@ msgstr "Alle zählen"
 msgid "Count by"
 msgstr "Zählen nach"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: dPXef5
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Zählen Sie Klicks, indem Sie Kampagnenlinks vor der ursprünglichen Seite über Twenty weiterleiten."
+msgid "Count clicks by routing campaign links through Thirty before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -10549,6 +10549,11 @@ msgstr "Dashboard-Widget"
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
 msgid "Dashboard widget · Sample data"
 msgstr "Dashboard-Widget · Beispieldaten"
+
+#. js-lingui-id: Tqv050
+#: src/modules/settings/roles/role-permissions/permission-flags/constants/SettingsRoleItemTypes.ts
+msgid "Dashboards and pages"
+msgstr ""
 
 #. js-lingui-id: HKH+W+
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -14047,10 +14052,10 @@ msgstr "Jeder Anbieter, der Ihre Daten verarbeitet"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Jedes reguläre Objekt folgt dem Zugriff für alle Objekte. Erweiterte Objekte haben ihren eigenen Zugriff, der mit dem Filter angezeigt wird."
 
-#. js-lingui-id: SpXUci
+#. js-lingui-id: fHeV/j
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
 msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"Every Thirty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
 "\n"
 "## ✨ What you get\n"
 "\n"
@@ -14070,25 +14075,6 @@ msgid ""
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Jeder Twenty-Arbeitsbereich beginnt mit dieser App. Sie definiert die Struktur Ihres CRM: die Kernobjekte, ihre Beziehungen zueinander sowie die Ansichten und Datensatzseiten, in denen Ihr Team arbeitet. Marketplace-Apps, KI-Agenten und Ihre eigenen Anpassungen bauen darauf auf.\n"
-"\n"
-"## ✨ Das erhalten Sie\n"
-"\n"
-"- **Personen & Unternehmen**: Ihre Kontakte und die Konten, zu denen sie gehören\n"
-"- **Opportunities**: Ihre Vertriebspipeline, Phase für Phase\n"
-"- **Notizen & Aufgaben**: Aktivitäten und Nachfassaktionen, die an jeden Datensatz angehängt sind\n"
-"- **E-Mails & Kalenderereignisse**: mit Ihren verbundenen Konten synchronisiert und mit den richtigen Datensätzen verknüpft\n"
-"- **Workflows & Dashboards**: Automatisierung und Berichterstellung auf Grundlage Ihrer Daten\n"
-"\n"
-"## 📌 Gut zu wissen\n"
-"\n"
-"- In jedem Arbeitsbereich installiert und von Twenty gepflegt\n"
-"- Kann nicht deinstalliert werden: Der restliche Arbeitsbereich baut darauf auf\n"
-"- Ihre eigenen Objekte, Felder und Layouts befinden sich in der **Custom**-App\n"
-"\n"
-"## 💳 Abrechnung\n"
-"\n"
-"**Kostenlos**: keine Credits, keine nutzungsbasierte Abrechnung."
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -14130,7 +14116,7 @@ msgstr "Alles"
 msgid "Everything else"
 msgstr ""
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: qFsbUF
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -14145,29 +14131,12 @@ msgid ""
 "\n"
 "- Created with your workspace and unique to it\n"
 "- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
+"- Customizations you make from the Thirty interface are saved here automatically\n"
 "\n"
 "## 💳 Billing\n"
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Alles, was Sie direkt in diesem Workspace erstellen, befindet sich hier. Jedes Objekt, Feld, jede Ansicht oder Automatisierung, die Sie zusätzlich zur Standard-App hinzufügen, wird unter Custom gruppiert, sodass Ihre Schemaänderungen, Oberflächenänderungen und Workspace-spezifische Logik an einem Ort bleiben.\n"
-"\n"
-"## ✨ Das erhalten Sie\n"
-"\n"
-"- **Benutzerdefinierte Objekte und Felder**: Ihr eigenes Datenmodell neben den Standardobjekten\n"
-"- **Ansichten, Navigationselemente und Datensatzlayouts**: die Oberflächen, die die Arbeitsweise Ihres Teams prägen\n"
-"- **Logikfunktionen, Front-Komponenten und Agenten**: Automatisierungen und Erweiterungen, die für diesen Workspace spezifisch sind\n"
-"\n"
-"## 📌 Gut zu wissen\n"
-"\n"
-"- Mit Ihrem Workspace erstellt und für ihn einzigartig\n"
-"- Kann nicht deinstalliert werden: Hier werden die Anpassungen Ihres Workspaces gespeichert\n"
-"- Anpassungen, die Sie über die Twenty-Oberfläche vornehmen, werden hier automatisch gespeichert\n"
-"\n"
-"## 💳 Abrechnung\n"
-"\n"
-"**Kostenlos**: keine Credits, keine nutzungsbasierte Abrechnung."
 
 #. js-lingui-id: YkRdXs
 #: src/modules/settings/roles/role-permissions/visibility/utils/getRoleVisibilityItems.ts
@@ -16344,10 +16313,10 @@ msgstr "Organisation erhalten"
 msgid "Get Organization Key"
 msgstr "Organisationsschlüssel erhalten"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: FxHbE6
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
-msgid "Get push notifications on this device when you are not looking at Twenty"
-msgstr "Erhalte Push-Benachrichtigungen auf diesem Gerät, wenn du Twenty nicht ansiehst"
+msgid "Get push notifications on this device when you are not looking at Thirty"
+msgstr ""
 
 #. js-lingui-id: NXEW3h
 #: src/pages/onboarding/InviteTeam.tsx
@@ -17575,10 +17544,10 @@ msgstr "Nur ausgewählte Ordner/Labels importieren"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Importieren oder fügen Sie die MCP-Konfiguration aus den JetBrains-Einstellungen hinzu."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: K87NwV
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Importiere die angehängten Dateien in Twenty. Ermittle, welche Datensätze sie enthalten, und richte den Arbeitsbereich danach aus: Verwende passende Objekte und Felder wieder, füge fehlende hinzu und erstelle dann die Datensätze und verknüpfe sie miteinander."
+msgid "Import the attached files into Thirty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -20211,10 +20180,10 @@ msgstr "Niedrigste zuerst"
 msgid "M"
 msgstr "Mio"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: mZANiP
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
-msgstr "macOS kann Benachrichtigungen blockieren, auch wenn {browserLabel} Twenty erlaubt. Öffnen Sie „Benachrichtigungen“, wählen Sie {settingsEntryLabel} aus und aktivieren Sie „Benachrichtigungen erlauben“. Wenn „Fokus“ aktiviert ist, deaktivieren Sie ihn. Senden Sie dann einen Test."
+msgid "macOS can block notifications even when {browserLabel} allows Thirty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+msgstr ""
 
 #. js-lingui-id: MsaCqr
 #: src/modules/settings/accounts/components/SettingsAccountsConnectionForm.tsx
@@ -21031,10 +21000,10 @@ msgstr "Modell ist erforderlich"
 msgid "Model tier · switches to an allowed model"
 msgstr "Modellstufe · wechselt zu einem zugelassenen Modell"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: eckQaG
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Modell, das verwendet wird, wenn Sie mit Twenty chatten"
+msgid "Model used when you chat with Thirty"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -24976,10 +24945,10 @@ msgstr "Seitenlayouts"
 msgid "Page name"
 msgstr "Seitenname"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Seite nicht gefunden | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: 2OTzV/
 #: src/modules/side-panel/pages/email-block-settings/components/SidePanelEmailPageStylePage.tsx
@@ -32700,10 +32669,10 @@ msgstr "Der Durchschnitt eines Zahlenfelds über die verknüpften Datensätze bz
 msgid "The AWS region for Bedrock"
 msgstr "Die AWS-Region für Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: /ztL0k
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Das Basisdatenmodell, auf dem jeder Twenty-Workspace ausgeführt wird."
+msgid "The base data model every Thirty workspace runs on."
+msgstr ""
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -33251,6 +33220,27 @@ msgstr "drittes"
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
 msgid "Third"
 msgstr "Drittes"
+
+#. js-lingui-id: bezD/z
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Thirty"
+msgstr ""
+
+#. js-lingui-id: M7RG/x
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Thirty adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: NX97GZ
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Thirty fields"
+msgstr ""
+
+#. js-lingui-id: RMCVOU
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Thirty fills each level with the best model that meets your requirements"
+msgstr ""
 
 #. js-lingui-id: 7rdgqz
 #: src/modules/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions.ts
@@ -34702,31 +34692,10 @@ msgstr "Wandelt true in false und false in true um."
 msgid "Turquoise"
 msgstr "Türkis"
 
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Twenty"
-msgstr "Twenty"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty fügt die Personen hinzu, denen Sie E-Mails schreiben und die Sie treffen, und hält sie ohne manuelle Dateneingabe auf dem neuesten Stand."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty-Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty-Felder"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty besetzt jede Stufe mit dem besten Modell, das Ihre Anforderungen erfüllt"
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -37163,10 +37132,10 @@ msgstr "Wöchentliches persönliches KI-Nutzungslimit erreicht. Workspace-Guthab
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: yuS4wP
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Willkommen bei Twenty"
+msgid "Welcome to Thirty"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -37523,10 +37492,10 @@ msgstr "Wird fehlschlagen"
 msgid "Will get this email"
 msgstr "Wird diese E-Mail erhalten"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: bOdmad
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "Windows kann {browserLabel} blockieren, auch wenn Twenty erlaubt ist. Öffnen Sie „Benachrichtigungen“, aktivieren Sie {settingsEntryLabel} und deaktivieren Sie „Nicht stören“. Senden Sie dann einen Test."
+msgid "Windows can block {browserLabel} even when Thirty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr ""
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -38363,10 +38332,10 @@ msgstr "Ihr Browser"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Ihr Browser hat die Anfrage geschlossen oder sie als Symbol in der Adressleiste angezeigt. Klicken Sie auf dieses Symbol und wählen Sie „Erlauben“. Fahren Sie dann fort."
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: L2L5Pd
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "Ihr Browser wird Sie fragen, ob Benachrichtigungen von Twenty angezeigt werden dürfen. Wählen Sie „Erlauben“."
+msgid "Your browser will ask to show notifications from Thirty. Choose Allow."
+msgstr ""
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -38587,10 +38556,10 @@ msgstr "Die Einrichtung Ihres Abonnements wurde nicht abgeschlossen."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Ihr Abonnementstatus ist: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: UO8wDY
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "Ihr System kann {browserLabel} blockieren, auch wenn Twenty erlaubt ist. Erlauben Sie Benachrichtigungen für {browserLabel} in Ihren Systemeinstellungen und senden Sie dann einen Test."
+msgid "Your system can block {browserLabel} even when Thirty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr ""
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts

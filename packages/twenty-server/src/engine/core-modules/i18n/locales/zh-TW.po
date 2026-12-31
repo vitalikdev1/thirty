@@ -2825,10 +2825,10 @@ msgstr "退信時間"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "從任何 CRM 匯出檔匯入您的公司、聯絡人和商機。"
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: E5F8Jk
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "將您的團隊帶入 Twenty。"
+msgid "Bring your team into Thirty."
+msgstr ""
 
 #. js-lingui-id: crVaxa
 #: src/engine/metadata-modules/permission-flag/constants/standard-permission-flag-definitions.constant.ts

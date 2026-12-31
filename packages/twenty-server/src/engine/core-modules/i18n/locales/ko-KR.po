@@ -2825,10 +2825,10 @@ msgstr "반송된 시각"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "모든 CRM 내보내기에서 회사, 연락처 및 거래를 가져오세요."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: E5F8Jk
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "팀을 Twenty로 초대하세요."
+msgid "Bring your team into Thirty."
+msgstr ""
 
 #. js-lingui-id: crVaxa
 #: src/engine/metadata-modules/permission-flag/constants/standard-permission-flag-definitions.constant.ts

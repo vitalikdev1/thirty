@@ -3246,10 +3246,10 @@ msgstr "Ավելացրեք Twenty MCP սպասարկիչը ձեր LibreChat-ի �
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Ավելացրեք Twenty հեռավար սպասարկիչը LM Studio-ի install հղումով։"
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 7NyBNY
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Ավելացրեք այս գրառումները ձեր DNS մատակարարի մոտ։ Twenty-ն դրանք ավտոմատ ստուգում է։"
+msgid "Add these records at your DNS provider. Thirty checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5706,10 +5706,10 @@ msgstr "Ինքնաբար ստեղծել անձանց գրառումներ՝ էլ
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Ավտոմատ կերպով տեղադրել այս հավելվածը բոլոր նոր ստեղծված աշխատանքային տարածքներում"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: fDNcjS
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty-ն ավտոմատ ընտրում է այս ռեժիմի համար։"
+msgid "Automatically selected by Thirty for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -6403,10 +6403,10 @@ msgstr "հեղինակ՝ {author}"
 msgid "by {trimmedAuthor}"
 msgstr "հեղինակ՝ {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: tEEdd9
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Twenty-ն օգտագործելով՝ դուք համաձայնում եք <0>Ծառայությունների մատուցման պայմաններին</0> և <1>Գաղտնիության քաղաքականությանը</1>։"
+msgid "By using Thirty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr ""
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7119,10 +7119,10 @@ msgstr "Փոփոխությունների մատյան"
 msgid "Changes"
 msgstr "Փոփոխություններ"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: lhNQeJ
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Փոփոխությունները պահվել են։ Թարմացված թույլտվությունները կիրառելու համար վերաբեռնեք բաց Twenty ներդիրները։ Վերաբեռնելն ավարտում է ակտիվ զանգերն ու ձայնագրումները։"
+msgid "Changes saved. Reload open Thirty tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr ""
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -9418,10 +9418,10 @@ msgstr "Հաշվել բոլորը"
 msgid "Count by"
 msgstr "Հաշվել ըստ"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: dPXef5
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Հաշվել սեղմումները՝ արշավի հղումները սկզբնական էջից առաջ Twenty-ի միջոցով ուղղորդելով։"
+msgid "Count clicks by routing campaign links through Thirty before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -10549,6 +10549,11 @@ msgstr "Վահանակի վիջեթ"
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
 msgid "Dashboard widget · Sample data"
 msgstr "Վահանակի վիջեթ · Նմուշային տվյալներ"
+
+#. js-lingui-id: Tqv050
+#: src/modules/settings/roles/role-permissions/permission-flags/constants/SettingsRoleItemTypes.ts
+msgid "Dashboards and pages"
+msgstr ""
 
 #. js-lingui-id: HKH+W+
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -14047,10 +14052,10 @@ msgstr "Ձեր տվյալները մշակող յուրաքանչյուր մատ
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Բոլոր սովորական օբյեկտները հետևում են բոլոր օբյեկտների հասանելիությանը։ Ընդլայնված օբյեկտներն ունեն իրենց սեփական հասանելիությունը, որը ցուցադրվում է զտիչով։"
 
-#. js-lingui-id: SpXUci
+#. js-lingui-id: fHeV/j
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
 msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"Every Thirty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
 "\n"
 "## ✨ What you get\n"
 "\n"
@@ -14070,25 +14075,6 @@ msgid ""
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Յուրաքանչյուր Twenty աշխատատարածք սկսվում է այս հավելվածով։ Այն սահմանում է ձեր CRM-ի կառուցվածքը՝ հիմնական օբյեկտները, դրանց փոխկապակցվածությունը և դիտումներն ու գրառումների էջերը, որոնցում աշխատում է ձեր թիմը։ Marketplace-ի հավելվածները, AI գործակալները և ձեր սեփական հարմարեցումները հիմնվում են դրա վրա։\n"
-"\n"
-"## ✨ Ինչ եք ստանում\n"
-"\n"
-"- **Մարդիկ և ընկերություններ**: ձեր կոնտակտները և այն հաշիվները, որոնց դրանք պատկանում են\n"
-"- **Հնարավորություններ**: ձեր վաճառքի խողովակաշարը՝ փուլ առ փուլ\n"
-"- **Նշումներ և առաջադրանքներ**: ցանկացած գրառման կցված գործունեություն և հետագա գործողություններ\n"
-"- **Էլ․ նամակներ և օրացույցային իրադարձություններ**: համաժամեցված են ձեր միացված հաշիվներից և կապված են համապատասխան գրառումների հետ\n"
-"- **Աշխատանքային հոսքեր և վահանակներ**: ավտոմատացում և հաշվետվություններ՝ ձեր տվյալների հիման վրա\n"
-"\n"
-"## 📌 Օգտակար է իմանալ\n"
-"\n"
-"- Տեղադրված է յուրաքանչյուր աշխատատարածքում և սպասարկվում է Twenty-ի կողմից\n"
-"- Չի կարող հեռացվել. աշխատատարածքի մնացած մասը կառուցված է դրա վրա\n"
-"- Ձեր սեփական օբյեկտները, դաշտերը և դասավորությունները գտնվում են **Պատվերով** հավելվածում\n"
-"\n"
-"## 💳 Վճարում\n"
-"\n"
-"**Անվճար**: առանց կրեդիտների, առանց չափագրման։"
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -14130,7 +14116,7 @@ msgstr "Ամեն ինչ"
 msgid "Everything else"
 msgstr ""
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: qFsbUF
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -14145,29 +14131,12 @@ msgid ""
 "\n"
 "- Created with your workspace and unique to it\n"
 "- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
+"- Customizations you make from the Thirty interface are saved here automatically\n"
 "\n"
 "## 💳 Billing\n"
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Այստեղ են գտնվում այն ամենը, ինչ ստեղծում եք անմիջապես այս աշխատատարածքում։ Յուրաքանչյուր օբյեկտ, դաշտ, դիտում կամ ավտոմատացում, որը ավելացնում եք Standard հավելվածի վրա, խմբավորվում է Հատուկ բաժնում, որպեսզի ձեր սխեմայի փոփոխությունները, միջերեսի փոփոխությունները և աշխատատարածքին հատուկ տրամաբանությունը մնան մեկ տեղում։\n"
-"\n"
-"## ✨ Ինչ եք ստանում\n"
-"\n"
-"- **Հատուկ օբյեկտներ և դաշտեր**. ձեր սեփական տվյալների մոդելը՝ ստանդարտ օբյեկտների կողքին\n"
-"- **Դիտումներ, նավարկման տարրեր և գրառումների դասավորություններ**. էկրաններ, որոնք ձևավորում են ձեր թիմի աշխատանքի եղանակը\n"
-"- **Տրամաբանական ֆունկցիաներ, ֆրոնտային բաղադրիչներ և գործակալներ**. այս աշխատատարածքին հատուկ ավտոմատացում և ընդլայնումներ\n"
-"\n"
-"## 📌 Օգտակար է իմանալ\n"
-"\n"
-"- Ստեղծվել է ձեր աշխատատարածքի հետ և եզակի է դրա համար\n"
-"- Չի կարող ապատեղադրվել. այն պարունակում է ձեր աշխատատարածքի հարմարեցումները\n"
-"- Twenty միջերեսից կատարած հարմարեցումները ավտոմատ կերպով պահվում են այստեղ\n"
-"\n"
-"## 💳 Վճարում\n"
-"\n"
-"**Անվճար**. կրեդիտներ չկան, չափագրում չկա։"
 
 #. js-lingui-id: YkRdXs
 #: src/modules/settings/roles/role-permissions/visibility/utils/getRoleVisibilityItems.ts
@@ -16344,10 +16313,10 @@ msgstr "Ստանալ Կազմակերպություն"
 msgid "Get Organization Key"
 msgstr "Ստանալ Կազմակերպության բանալի"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: FxHbE6
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
-msgid "Get push notifications on this device when you are not looking at Twenty"
-msgstr "Ստացեք push ծանուցումներ այս սարքում, երբ չեք դիտում Twenty-ը"
+msgid "Get push notifications on this device when you are not looking at Thirty"
+msgstr ""
 
 #. js-lingui-id: NXEW3h
 #: src/pages/onboarding/InviteTeam.tsx
@@ -17575,10 +17544,10 @@ msgstr "Ներմուծել միայն ընտրված թղթապանակները/
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Ներմուծեք կամ ավելացրեք MCP կազմաձևը JetBrains-ի կարգավորումներից։"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: K87NwV
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Ներմուծեք կցված ֆայլերը Twenty։ Որոշեք, թե ինչ գրառումներ են դրանք պարունակում, և ձևավորեք աշխատանքային տարածքը դրանց շուրջ. վերօգտագործեք համապատասխան օբյեկտներն ու դաշտերը, ավելացրեք բացակայողները, ապա ստեղծեք գրառումները և կապեք դրանք միմյանց։"
+msgid "Import the attached files into Thirty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -20211,10 +20180,10 @@ msgstr "Սկզբում՝ ամենացածրը"
 msgid "M"
 msgstr "մլն"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: mZANiP
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
-msgstr "macOS-ը կարող է արգելափակել ծանուցումները, նույնիսկ եթե {browserLabel}-ը թույլատրում է Twenty-ին։ Բացեք «Ծանուցումներ»-ը, ընտրեք {settingsEntryLabel}-ը և միացրեք «Թույլատրել ծանուցումները»-ը։ Եթե «Կենտրոնացում»-ը միացված է, անջատեք այն։ Ապա ուղարկեք փորձնական ծանուցում։"
+msgid "macOS can block notifications even when {browserLabel} allows Thirty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+msgstr ""
 
 #. js-lingui-id: MsaCqr
 #: src/modules/settings/accounts/components/SettingsAccountsConnectionForm.tsx
@@ -21031,10 +21000,10 @@ msgstr "Մոդելը պարտադիր է"
 msgid "Model tier · switches to an allowed model"
 msgstr "Մոդելի մակարդակ · անցնում է թույլատրված մոդելի"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: eckQaG
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Մոդել, որն օգտագործվում է Twenty-ի հետ զրուցելիս"
+msgid "Model used when you chat with Thirty"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -24976,10 +24945,10 @@ msgstr "Էջերի դասավորություններ"
 msgid "Page name"
 msgstr "Էջի անուն"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Էջը չի գտնվել | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: 2OTzV/
 #: src/modules/side-panel/pages/email-block-settings/components/SidePanelEmailPageStylePage.tsx
@@ -32700,10 +32669,10 @@ msgstr "Կապված գրառումների կամ պայմանին համապա
 msgid "The AWS region for Bedrock"
 msgstr "AWS տարածաշրջանը Bedrock-ի համար"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: /ztL0k
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Հիմնական տվյալների մոդելը, որի վրա աշխատում է Twenty-ի յուրաքանչյուր աշխատատարածք։"
+msgid "The base data model every Thirty workspace runs on."
+msgstr ""
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -33251,6 +33220,27 @@ msgstr "երրորդ"
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
 msgid "Third"
 msgstr "Երրորդ"
+
+#. js-lingui-id: bezD/z
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Thirty"
+msgstr ""
+
+#. js-lingui-id: M7RG/x
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Thirty adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: NX97GZ
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Thirty fields"
+msgstr ""
+
+#. js-lingui-id: RMCVOU
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Thirty fills each level with the best model that meets your requirements"
+msgstr ""
 
 #. js-lingui-id: 7rdgqz
 #: src/modules/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions.ts
@@ -34702,31 +34692,10 @@ msgstr "True-ը դարձնում է false, իսկ false-ը՝ true։"
 msgid "Turquoise"
 msgstr "Փիրուզագույն"
 
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Twenty"
-msgstr "Twenty"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty-ն ավելացնում է այն մարդկանց, որոնց նամակ եք ուղարկում և հանդիպում, ու պահում է նրանց տվյալները թարմ՝ առանց տվյալների ձեռքով մուտքագրման։"
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty դաշտեր"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty-ը յուրաքանչյուր մակարդակը համալրում է ձեր պահանջներին համապատասխանող լավագույն մոդելով"
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -37163,10 +37132,10 @@ msgstr "Անձնական AI-ի շաբաթական օգտագործման սահ�
 msgid "weeks"
 msgstr "շաբաթներ"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: yuS4wP
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Բարի գալուստ Twenty"
+msgid "Welcome to Thirty"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -37523,10 +37492,10 @@ msgstr "Կձախողվի"
 msgid "Will get this email"
 msgstr "Կստանա այս էլ. նամակը"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: bOdmad
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "Windows-ը կարող է արգելափակել {browserLabel}-ը, նույնիսկ եթե Twenty-ը թույլատրված է։ Բացեք «Ծանուցումներ»-ը, միացրեք {settingsEntryLabel}-ը և անջատեք «Չանհանգստացնել»-ը։ Ապա ուղարկեք փորձնական ծանուցում։"
+msgid "Windows can block {browserLabel} even when Thirty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr ""
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -38363,10 +38332,10 @@ msgstr "ձեր դիտարկիչը"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Ձեր դիտարկիչը փակել է հարցումը կամ այն ցուցադրել է որպես պատկերակ հասցեի տողում։ Սեղմեք այդ պատկերակի վրա և ընտրեք «Թույլատրել», ապա շարունակեք։"
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: L2L5Pd
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "Ձեր դիտարկիչը կհարցնի՝ արդյոք ցուցադրի Twenty-ի ծանուցումները։ Ընտրեք «Թույլատրել»։"
+msgid "Your browser will ask to show notifications from Thirty. Choose Allow."
+msgstr ""
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -38587,10 +38556,10 @@ msgstr "Ձեր բաժանորդագրության կարգավորումը չի 
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Ձեր բաժանորդագրության կարգավիճակը՝ {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: UO8wDY
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "Ձեր համակարգը կարող է արգելափակել {browserLabel}-ը, նույնիսկ եթե Twenty-ը թույլատրված է։ Ձեր համակարգի կարգավորումներում թույլատրեք {browserLabel}-ի ծանուցումները, ապա ուղարկեք փորձնական ծանուցում։"
+msgid "Your system can block {browserLabel} even when Thirty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr ""
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts

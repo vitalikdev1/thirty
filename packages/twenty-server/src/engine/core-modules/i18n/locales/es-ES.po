@@ -2825,10 +2825,10 @@ msgstr "Fecha de rebote"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Importa tus empresas, contactos y negocios desde cualquier exportación de CRM."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: E5F8Jk
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Incorpora a tu equipo a Twenty."
+msgid "Bring your team into Thirty."
+msgstr ""
 
 #. js-lingui-id: crVaxa
 #: src/engine/metadata-modules/permission-flag/constants/standard-permission-flag-definitions.constant.ts

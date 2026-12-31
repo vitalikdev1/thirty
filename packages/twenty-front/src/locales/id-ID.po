@@ -3246,10 +3246,10 @@ msgstr "Tambahkan server MCP Twenty ke file konfigurasi LibreChat Anda."
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Tambahkan server jarak jauh Twenty dengan tautan instalasi LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: 7NyBNY
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Tambahkan rekaman ini di penyedia DNS Anda. Twenty memeriksanya secara otomatis."
+msgid "Add these records at your DNS provider. Thirty checks them automatically."
+msgstr ""
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -5706,10 +5706,10 @@ msgstr "Buat rekaman Orang secara otomatis saat menerima atau mengirim email"
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Instal aplikasi ini secara otomatis di setiap ruang kerja yang baru dibuat"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: fDNcjS
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Dipilih secara otomatis oleh Twenty untuk mode ini."
+msgid "Automatically selected by Thirty for this mode."
+msgstr ""
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -6403,10 +6403,10 @@ msgstr "oleh {author}"
 msgid "by {trimmedAuthor}"
 msgstr "oleh {trimmedAuthor}"
 
-#. js-lingui-id: gynnGv
+#. js-lingui-id: tEEdd9
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
-msgstr "Dengan menggunakan Twenty, Anda menyetujui <0>Ketentuan Layanan</0> dan <1>Kebijakan Privasi</1>."
+msgid "By using Thirty, you agree to the <0>Terms of Service</0> and <1>Privacy Policy</1>."
+msgstr ""
 
 #. js-lingui-id: Yx41df
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
@@ -7119,10 +7119,10 @@ msgstr "Log perubahan"
 msgid "Changes"
 msgstr "Perubahan"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: lhNQeJ
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Perubahan disimpan. Muat ulang tab Twenty yang terbuka untuk menerapkan izin yang diperbarui. Memuat ulang akan mengakhiri panggilan dan rekaman aktif."
+msgid "Changes saved. Reload open Thirty tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr ""
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -9418,10 +9418,10 @@ msgstr "Hitung semua"
 msgid "Count by"
 msgstr "Hitung berdasarkan"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: dPXef5
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Hitung klik dengan merutekan tautan kampanye melalui Twenty sebelum halaman asli."
+msgid "Count clicks by routing campaign links through Thirty before the original page."
+msgstr ""
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -10549,6 +10549,11 @@ msgstr "Widget dasbor"
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalFrontComponentCard.tsx
 msgid "Dashboard widget · Sample data"
 msgstr "Widget dasbor · Data sampel"
+
+#. js-lingui-id: Tqv050
+#: src/modules/settings/roles/role-permissions/permission-flags/constants/SettingsRoleItemTypes.ts
+msgid "Dashboards and pages"
+msgstr ""
 
 #. js-lingui-id: HKH+W+
 #: src/modules/settings/applications/constants/ApplicationContentSections.ts
@@ -14047,10 +14052,10 @@ msgstr "Setiap penyedia yang menangani data Anda"
 msgid "Every regular object follows the all objects access. Advanced objects have their own access, shown with the filter."
 msgstr "Setiap objek reguler mengikuti akses semua objek. Objek lanjutan memiliki aksesnya sendiri, yang ditampilkan dengan filter."
 
-#. js-lingui-id: SpXUci
+#. js-lingui-id: fHeV/j
 #: src/modules/applications/utils/getStandardApplicationReadme.ts
 msgid ""
-"Every Twenty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
+"Every Thirty workspace starts with this app. It defines the shape of your CRM: the core objects, how they relate to each other, and the views and record pages your team works in. Marketplace apps, AI agents and your own customizations all build on top of it.\n"
 "\n"
 "## ✨ What you get\n"
 "\n"
@@ -14070,25 +14075,6 @@ msgid ""
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Setiap ruang kerja Twenty dimulai dengan aplikasi ini. Aplikasi ini menentukan bentuk CRM Anda: objek inti, cara objek tersebut saling berhubungan, serta tampilan dan halaman rekaman yang digunakan tim Anda. Aplikasi Marketplace, agen AI, dan penyesuaian Anda sendiri semuanya dibangun di atasnya.\n"
-"\n"
-"## ✨ Yang Anda dapatkan\n"
-"\n"
-"- **Orang & Perusahaan**: kontak Anda dan akun yang terkait dengannya\n"
-"- **Peluang**: pipeline penjualan Anda, tahap demi tahap\n"
-"- **Catatan & Tugas**: aktivitas dan tindak lanjut yang dilampirkan ke rekaman apa pun\n"
-"- **Email & acara Kalender**: disinkronkan dari akun terhubung Anda dan ditautkan ke rekaman yang tepat\n"
-"- **Alur Kerja & Dasbor**: otomatisasi dan pelaporan berdasarkan data Anda\n"
-"\n"
-"## 📌 Perlu diketahui\n"
-"\n"
-"- Diinstal di setiap ruang kerja dan dikelola oleh Twenty\n"
-"- Tidak dapat dihapus: bagian lain dari ruang kerja dibangun di atasnya\n"
-"- Objek, bidang, dan tata letak Anda sendiri berada di aplikasi **Kustom**\n"
-"\n"
-"## 💳 Penagihan\n"
-"\n"
-"**Gratis**: tanpa kredit, tanpa pengukuran."
 
 #. js-lingui-id: PsQmAw
 #: src/modules/conditional-availability/filter-builder/components/ConditionalAvailabilityVisibilitySettings.tsx
@@ -14130,7 +14116,7 @@ msgstr "Semuanya"
 msgid "Everything else"
 msgstr ""
 
-#. js-lingui-id: BnV3Mw
+#. js-lingui-id: qFsbUF
 #: src/modules/applications/utils/getCustomApplicationReadme.ts
 msgid ""
 "Everything you build directly in this workspace lives here. Every object, field, view or automation you add on top of the Standard app is grouped under Custom, so your schema changes, interface changes and workspace-specific logic stay in one place.\n"
@@ -14145,29 +14131,12 @@ msgid ""
 "\n"
 "- Created with your workspace and unique to it\n"
 "- Cannot be uninstalled: it holds your workspace's customizations\n"
-"- Customizations you make from the Twenty interface are saved here automatically\n"
+"- Customizations you make from the Thirty interface are saved here automatically\n"
 "\n"
 "## 💳 Billing\n"
 "\n"
 "**Free**: no credits, no metering."
 msgstr ""
-"Semua yang Anda bangun langsung di ruang kerja ini berada di sini. Setiap objek, bidang, tampilan, atau otomatisasi yang Anda tambahkan di atas aplikasi Standard dikelompokkan di bawah Kustom, sehingga perubahan skema, perubahan antarmuka, dan logika khusus ruang kerja Anda tetap berada di satu tempat.\n"
-"\n"
-"## ✨ Yang Anda dapatkan\n"
-"\n"
-"- **Objek dan bidang kustom**: model data Anda sendiri, di samping objek standar\n"
-"- **Tampilan, item navigasi, dan tata letak rekaman**: layar yang membentuk cara tim Anda bekerja\n"
-"- **Fungsi logika, komponen front, dan agen**: otomatisasi dan ekstensi khusus untuk ruang kerja ini\n"
-"\n"
-"## 📌 Perlu diketahui\n"
-"\n"
-"- Dibuat bersama ruang kerja Anda dan unik untuknya\n"
-"- Tidak dapat dihapus: aplikasi ini menyimpan penyesuaian ruang kerja Anda\n"
-"- Penyesuaian yang Anda lakukan dari antarmuka Twenty disimpan di sini secara otomatis\n"
-"\n"
-"## 💳 Penagihan\n"
-"\n"
-"**Gratis**: tanpa kredit, tanpa pengukuran."
 
 #. js-lingui-id: YkRdXs
 #: src/modules/settings/roles/role-permissions/visibility/utils/getRoleVisibilityItems.ts
@@ -16344,10 +16313,10 @@ msgstr "Dapatkan Organisasi"
 msgid "Get Organization Key"
 msgstr "Dapatkan Kunci Organisasi"
 
-#. js-lingui-id: tSEBGq
+#. js-lingui-id: FxHbE6
 #: src/modules/settings/experience/components/SettingsExperienceNotificationsTab.tsx
-msgid "Get push notifications on this device when you are not looking at Twenty"
-msgstr "Dapatkan notifikasi push di perangkat ini saat Anda tidak sedang melihat Twenty"
+msgid "Get push notifications on this device when you are not looking at Thirty"
+msgstr ""
 
 #. js-lingui-id: NXEW3h
 #: src/pages/onboarding/InviteTeam.tsx
@@ -17575,10 +17544,10 @@ msgstr "Impor hanya folder/label yang dipilih"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Impor atau tambahkan konfigurasi MCP dari pengaturan JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: K87NwV
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Impor file terlampir ke Twenty. Tentukan catatan yang dikandungnya dan bentuk ruang kerja berdasarkan catatan tersebut — objek, bidang, tampilan, dan catatan itu sendiri."
+msgid "Import the attached files into Thirty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr ""
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -20211,10 +20180,10 @@ msgstr "Terendah terlebih dahulu"
 msgid "M"
 msgstr "jt"
 
-#. js-lingui-id: PcJKDa
+#. js-lingui-id: mZANiP
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "macOS can block notifications even when {browserLabel} allows Twenty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
-msgstr "macOS dapat memblokir notifikasi bahkan saat {browserLabel} mengizinkan Twenty. Buka Notifikasi, pilih {settingsEntryLabel}, lalu aktifkan Izinkan notifikasi. Jika Fokus aktif, nonaktifkan. Kemudian kirim uji."
+msgid "macOS can block notifications even when {browserLabel} allows Thirty. Open Notifications, select {settingsEntryLabel} and turn on Allow notifications. If Focus is on, turn it off. Then send a test."
+msgstr ""
 
 #. js-lingui-id: MsaCqr
 #: src/modules/settings/accounts/components/SettingsAccountsConnectionForm.tsx
@@ -21031,10 +21000,10 @@ msgstr "Model diperlukan"
 msgid "Model tier · switches to an allowed model"
 msgstr "Tingkat model · beralih ke model yang diizinkan"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: eckQaG
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Model yang digunakan saat Anda mengobrol dengan Twenty"
+msgid "Model used when you chat with Thirty"
+msgstr ""
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/constants/SettingsAiPage.ts
@@ -24976,10 +24945,10 @@ msgstr "Tata letak halaman"
 msgid "Page name"
 msgstr "Nama halaman"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: boJlGf
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Halaman Tidak Ditemukan | Twenty"
+msgid "Page Not Found"
+msgstr ""
 
 #. js-lingui-id: 2OTzV/
 #: src/modules/side-panel/pages/email-block-settings/components/SidePanelEmailPageStylePage.tsx
@@ -32700,10 +32669,10 @@ msgstr "Rata-rata bidang angka pada rekaman terkait, atau pada rekaman yang sesu
 msgid "The AWS region for Bedrock"
 msgstr "Wilayah AWS untuk Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: /ztL0k
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Model data dasar yang digunakan oleh setiap ruang kerja Twenty."
+msgid "The base data model every Thirty workspace runs on."
+msgstr ""
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -33251,6 +33220,27 @@ msgstr "ketiga"
 #: src/modules/object-record/record-merge/utils/getPositionWordLabel.ts
 msgid "Third"
 msgstr "Ketiga"
+
+#. js-lingui-id: bezD/z
+#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
+msgid "Thirty"
+msgstr ""
+
+#. js-lingui-id: M7RG/x
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Thirty adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr ""
+
+#. js-lingui-id: NX97GZ
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Thirty fields"
+msgstr ""
+
+#. js-lingui-id: RMCVOU
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Thirty fills each level with the best model that meets your requirements"
+msgstr ""
 
 #. js-lingui-id: 7rdgqz
 #: src/modules/ui/input/components/internal/date/constants/RelativeDateDirectionSelectOptions.ts
@@ -34704,31 +34694,10 @@ msgstr "Mengubah benar menjadi salah dan salah menjadi benar."
 msgid "Turquoise"
 msgstr "Pirus"
 
-#. js-lingui-id: mjtt7m
-#: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsTwentySection.tsx
-msgid "Twenty"
-msgstr "Twenty"
-
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty menambahkan orang yang Anda kirimi email dan temui, serta menjaga informasi mereka tetap terbaru tanpa entri data manual."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
-
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Bidang Twenty"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty mengisi setiap tingkat dengan model terbaik yang memenuhi kebutuhan Anda"
 
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
@@ -37165,10 +37134,10 @@ msgstr "Penggunaan AI pribadi mingguan telah mencapai batas. Kini menggunakan kr
 msgid "weeks"
 msgstr "minggu"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: yuS4wP
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Selamat datang di Twenty"
+msgid "Welcome to Thirty"
+msgstr ""
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/ai-chat/workspace-setup/components/WorkspaceSetupChatPreamble.tsx
@@ -37525,10 +37494,10 @@ msgstr "Akan gagal"
 msgid "Will get this email"
 msgstr "Akan menerima email ini"
 
-#. js-lingui-id: BQiUZ6
+#. js-lingui-id: bOdmad
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Windows can block {browserLabel} even when Twenty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
-msgstr "Windows dapat memblokir {browserLabel} bahkan saat Twenty diizinkan. Buka Notifikasi, aktifkan {settingsEntryLabel}, dan matikan Jangan ganggu. Lalu kirim notifikasi uji."
+msgid "Windows can block {browserLabel} even when Thirty is allowed. Open Notifications, turn on {settingsEntryLabel} and turn off Do not disturb. Then send a test."
+msgstr ""
 
 #. js-lingui-id: UcBL9G
 #: src/modules/settings/mcp/utils/buildMcpSetupCategories.tsx
@@ -38365,10 +38334,10 @@ msgstr "browser Anda"
 msgid "Your browser closed the request or showed it as an icon in the address bar. Click that icon and choose Allow, then continue."
 msgstr "Browser Anda menutup permintaan atau menampilkannya sebagai ikon di bilah alamat. Klik ikon tersebut dan pilih Izinkan, lalu lanjutkan."
 
-#. js-lingui-id: o3PWYJ
+#. js-lingui-id: L2L5Pd
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your browser will ask to show notifications from Twenty. Choose Allow."
-msgstr "Browser Anda akan meminta untuk menampilkan notifikasi dari Twenty. Pilih Izinkan."
+msgid "Your browser will ask to show notifications from Thirty. Choose Allow."
+msgstr ""
 
 #. js-lingui-id: u1O1GV
 #: src/modules/settings/billing/hooks/useWaitForPaymentRecovery.tsx
@@ -38589,10 +38558,10 @@ msgstr "Penyiapan langganan Anda belum selesai."
 msgid "Your subscription status is: {statusLabel}"
 msgstr "Status langganan Anda adalah: {statusLabel}"
 
-#. js-lingui-id: nH1nrf
+#. js-lingui-id: UO8wDY
 #: src/modules/settings/experience/components/BrowserNotificationSetupDialog.tsx
-msgid "Your system can block {browserLabel} even when Twenty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
-msgstr "Sistem Anda dapat memblokir {browserLabel} bahkan saat Twenty diizinkan. Izinkan notifikasi untuk {browserLabel} di pengaturan sistem Anda, lalu kirim notifikasi pengujian."
+msgid "Your system can block {browserLabel} even when Thirty is allowed. Allow notifications for {browserLabel} in your system settings, then send a test."
+msgstr ""
 
 #. js-lingui-id: RMyx+h
 #: src/modules/getting-started/utils/getGettingStartedKeepPlanDescription.ts
